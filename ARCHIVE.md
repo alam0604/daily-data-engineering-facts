@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **18** across **13** days.
+Every daily pick so far: **19** across **14** days.
 
 
 ## 2026-11
 
+- [2026-11-29](archive/2026/11/2026-11-29.md): Two PySpark contracts Staff DEs learn on a bad Tuesday: foreachBatch restarts and applyInPandas skew
 - [2026-11-28](archive/2026/11/2026-11-28.md): Catalyst Optimizer in Apache Spark: The Compiler Behind Every DataFrame Query
 - [2026-11-27](archive/2026/11/2026-11-27.md): Why Tuning maxPartitionBytes to Fix Spark’s Small Files Problem Can Silently Backfire
 - [2026-11-26](archive/2026/11/2026-11-26.md): Spark’s Catalyst Optimizer vs Tungsten Execution Engine: The Brain and the Brawn Behind Apache…

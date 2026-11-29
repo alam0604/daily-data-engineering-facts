@@ -192,5 +192,16 @@
   "brief": "Most Spark developers know Catalyst as: Continue reading on Towards Data Engineering »",
   "fact_topic": "Microsoft Fabric",
   "fact": "Fabric Data Factory = Data pipelines (the ADF-style orchestrator) plus Dataflow Gen2 (Power Query-based transformations that can write to Lakehouse or Warehouse)."
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "Read of the day",
+  "source": "dev.to",
+  "title": "Two PySpark contracts Staff DEs learn on a bad Tuesday: foreachBatch restarts and applyInPandas skew",
+  "url": "https://dev.to/firfircelik/two-pyspark-contracts-staff-des-learn-on-a-bad-tuesday-foreachbatch-restarts-and-applyinpandas-skew-39pa",
+  "author": "Firat Celik",
+  "brief": "Your streaming MERGE looked fine in the notebook. Your applyInPandas transform looked elegant. Then a...",
+  "fact_topic": "Microsoft Fabric",
+  "fact": "Mirroring replicates databases such as Azure SQL, Cosmos DB and Snowflake into OneLake as Delta tables, continuously and with near-real-time latency."
  }
 ]
