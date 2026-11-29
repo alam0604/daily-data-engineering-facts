@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[Catalyst Optimizer in Apache Spark: The Compiler Behind Every DataFrame Query](https://medium.com/towards-data-engineering/catalyst-optimizer-in-apache-spark-the-compiler-behind-every-dataframe-query-18987859c2da)** by Think Data · *Medium*
+**[Two PySpark contracts Staff DEs learn on a bad Tuesday: foreachBatch restarts and applyInPandas skew](https://dev.to/firfircelik/two-pyspark-contracts-staff-des-learn-on-a-bad-tuesday-foreachbatch-restarts-and-applyinpandas-skew-39pa)** by Firat Celik · *dev.to*
 
-> Most Spark developers know Catalyst as: Continue reading on Towards Data Engineering »
+> Your streaming MERGE looked fine in the notebook. Your applyInPandas transform looked elegant. Then a...
 
-**Quick fact (Microsoft Fabric):** Fabric Data Factory = Data pipelines (the ADF-style orchestrator) plus Dataflow Gen2 (Power Query-based transformations that can write to Lakehouse or Warehouse).
+**Quick fact (Microsoft Fabric):** Mirroring replicates databases such as Azure SQL, Cosmos DB and Snowflake into OneLake as Delta tables, continuously and with near-real-time latency.
 
-<sub>updated 2026-11-28</sub>
+<sub>updated 2026-11-29</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-11-28-40ff23.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-11-29-a4888c.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

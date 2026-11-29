@@ -112,5 +112,11 @@
   "url": "https://medium.com/towards-data-engineering/catalyst-optimizer-in-apache-spark-the-compiler-behind-every-dataframe-query-18987859c2da",
   "title": "Catalyst Optimizer in Apache Spark: The Compiler Behind Every DataFrame Query",
   "source": "Medium"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "https://dev.to/firfircelik/two-pyspark-contracts-staff-des-learn-on-a-bad-tuesday-foreachbatch-restarts-and-applyinpandas-skew-39pa",
+  "title": "Two PySpark contracts Staff DEs learn on a bad Tuesday: foreachBatch restarts and applyInPandas skew",
+  "source": "dev.to"
  }
 ]
