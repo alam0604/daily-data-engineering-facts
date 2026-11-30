@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[Two PySpark contracts Staff DEs learn on a bad Tuesday: foreachBatch restarts and applyInPandas skew](https://dev.to/firfircelik/two-pyspark-contracts-staff-des-learn-on-a-bad-tuesday-foreachbatch-restarts-and-applyinpandas-skew-39pa)** by Firat Celik · *dev.to*
+**[Como aprendi Apache Spark — Parte 4: Shuffle — onde a performance começa a ficar avançada](https://dev.to/renanpyd/como-aprendi-apache-spark-parte-4-shuffle-onde-a-performance-comeca-a-ficar-avancada-1e4g)** by renanpyd · *dev.to*
 
-> Your streaming MERGE looked fine in the notebook. Your applyInPandas transform looked elegant. Then a...
+> No artigo anterior, vimos que existe uma relação fundamental no Apache Spark: Dados ...
 
-**Quick fact (Microsoft Fabric):** Mirroring replicates databases such as Azure SQL, Cosmos DB and Snowflake into OneLake as Delta tables, continuously and with near-real-time latency.
+**Quick fact (Microsoft Fabric):** Fabric Spark starter pools are pre-warmed, so notebook sessions start in seconds. Custom pools let you choose node size and autoscale, at the cost of a slower start.
 
-<sub>updated 2026-11-29</sub>
+<sub>updated 2026-11-30</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-11-29-a4888c.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-11-30-5342fa.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

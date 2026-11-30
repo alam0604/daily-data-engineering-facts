@@ -118,5 +118,11 @@
   "url": "https://dev.to/firfircelik/two-pyspark-contracts-staff-des-learn-on-a-bad-tuesday-foreachbatch-restarts-and-applyinpandas-skew-39pa",
   "title": "Two PySpark contracts Staff DEs learn on a bad Tuesday: foreachBatch restarts and applyInPandas skew",
   "source": "dev.to"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "https://dev.to/renanpyd/como-aprendi-apache-spark-parte-4-shuffle-onde-a-performance-comeca-a-ficar-avancada-1e4g",
+  "title": "Como aprendi Apache Spark — Parte 4: Shuffle — onde a performance começa a ficar avançada",
+  "source": "dev.to"
  }
 ]
