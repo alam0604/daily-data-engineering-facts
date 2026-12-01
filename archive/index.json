@@ -214,5 +214,16 @@
   "brief": "No artigo anterior, vimos que existe uma relação fundamental no Apache Spark: Dados ...",
   "fact_topic": "Microsoft Fabric",
   "fact": "Fabric Spark starter pools are pre-warmed, so notebook sessions start in seconds. Custom pools let you choose node size and autoscale, at the cost of a slower start."
+ },
+ {
+  "date": "2026-12-01",
+  "kind": "Read of the day",
+  "source": "dev.to",
+  "title": "Delta Lake Change Data Feed on Azure Databricks: readChangeFeed, Incremental MERGE, and the Retention Traps",
+  "url": "https://dev.to/karanpulyala/delta-lake-change-data-feed-on-azure-databricks-readchangefeed-incremental-merge-and-the-3i8o",
+  "author": "Karan P",
+  "brief": "Most Silver-to-Gold jobs I've seen start the same way: re-read the whole Silver table, recompute...",
+  "fact_topic": "Microsoft Fabric",
+  "fact": "Real-Time Intelligence in Fabric: Eventstreams ingest events, Eventhouses (KQL databases) store and query them, and Activator triggers actions on patterns."
  }
 ]

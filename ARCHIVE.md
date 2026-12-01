@@ -1,7 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **20** across **15** days.
+Every daily pick so far: **21** across **16** days.
 
+
+## 2026-12
+
+- [2026-12-01](archive/2026/12/2026-12-01.md): Delta Lake Change Data Feed on Azure Databricks: readChangeFeed, Incremental MERGE, and the Retention Traps
 
 ## 2026-11
 
