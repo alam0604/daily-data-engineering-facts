@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[Como aprendi Apache Spark — Parte 4: Shuffle — onde a performance começa a ficar avançada](https://dev.to/renanpyd/como-aprendi-apache-spark-parte-4-shuffle-onde-a-performance-comeca-a-ficar-avancada-1e4g)** by renanpyd · *dev.to*
+**[Delta Lake Change Data Feed on Azure Databricks: readChangeFeed, Incremental MERGE, and the Retention Traps](https://dev.to/karanpulyala/delta-lake-change-data-feed-on-azure-databricks-readchangefeed-incremental-merge-and-the-3i8o)** by Karan P · *dev.to*
 
-> No artigo anterior, vimos que existe uma relação fundamental no Apache Spark: Dados ...
+> Most Silver-to-Gold jobs I've seen start the same way: re-read the whole Silver table, recompute...
 
-**Quick fact (Microsoft Fabric):** Fabric Spark starter pools are pre-warmed, so notebook sessions start in seconds. Custom pools let you choose node size and autoscale, at the cost of a slower start.
+**Quick fact (Microsoft Fabric):** Real-Time Intelligence in Fabric: Eventstreams ingest events, Eventhouses (KQL databases) store and query them, and Activator triggers actions on patterns.
 
-<sub>updated 2026-11-30</sub>
+<sub>updated 2026-12-01</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-11-30-5342fa.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-01-530670.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

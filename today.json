@@ -1,11 +1,11 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "kind": "Read of the day",
  "source": "dev.to",
- "title": "Como aprendi Apache Spark — Parte 4: Shuffle — onde a performance começa a ficar avançada",
- "url": "https://dev.to/renanpyd/como-aprendi-apache-spark-parte-4-shuffle-onde-a-performance-comeca-a-ficar-avancada-1e4g",
- "author": "renanpyd",
- "brief": "No artigo anterior, vimos que existe uma relação fundamental no Apache Spark: Dados ...",
+ "title": "Delta Lake Change Data Feed on Azure Databricks: readChangeFeed, Incremental MERGE, and the Retention Traps",
+ "url": "https://dev.to/karanpulyala/delta-lake-change-data-feed-on-azure-databricks-readchangefeed-incremental-merge-and-the-3i8o",
+ "author": "Karan P",
+ "brief": "Most Silver-to-Gold jobs I've seen start the same way: re-read the whole Silver table, recompute...",
  "fact_topic": "Microsoft Fabric",
- "fact": "Fabric Spark starter pools are pre-warmed, so notebook sessions start in seconds. Custom pools let you choose node size and autoscale, at the cost of a slower start."
+ "fact": "Real-Time Intelligence in Fabric: Eventstreams ingest events, Eventhouses (KQL databases) store and query them, and Activator triggers actions on patterns."
 }

@@ -124,5 +124,11 @@
   "url": "https://dev.to/renanpyd/como-aprendi-apache-spark-parte-4-shuffle-onde-a-performance-comeca-a-ficar-avancada-1e4g",
   "title": "Como aprendi Apache Spark — Parte 4: Shuffle — onde a performance começa a ficar avançada",
   "source": "dev.to"
+ },
+ {
+  "date": "2026-12-01",
+  "url": "https://dev.to/karanpulyala/delta-lake-change-data-feed-on-azure-databricks-readchangefeed-incremental-merge-and-the-3i8o",
+  "title": "Delta Lake Change Data Feed on Azure Databricks: readChangeFeed, Incremental MERGE, and the Retention Traps",
+  "source": "dev.to"
  }
 ]
