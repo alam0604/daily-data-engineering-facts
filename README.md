@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[Delta Lake Change Data Feed on Azure Databricks: readChangeFeed, Incremental MERGE, and the Retention Traps](https://dev.to/karanpulyala/delta-lake-change-data-feed-on-azure-databricks-readchangefeed-incremental-merge-and-the-3i8o)** by Karan P · *dev.to*
+**[Databricks Interview Master Series #3: Lakehouse Architecture Explained](https://medium.com/@learninghub984/databricks-interview-master-series-3-lakehouse-architecture-explained-09c849bb48c3)** by Learninghub · *Medium*
 
-> Most Silver-to-Gold jobs I've seen start the same way: re-read the whole Silver table, recompute...
+> Introduction Continue reading on Medium »
 
-**Quick fact (Microsoft Fabric):** Real-Time Intelligence in Fabric: Eventstreams ingest events, Eventhouses (KQL databases) store and query them, and Activator triggers actions on patterns.
+**Quick fact (SQL):** RANK leaves gaps after ties (1,1,3), DENSE_RANK doesn't (1,1,2), and ROW_NUMBER always gives unique numbers (1,2,3).
 
-<sub>updated 2026-12-01</sub>
+<sub>updated 2026-12-03</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-01-530670.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-03-75c9cb.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

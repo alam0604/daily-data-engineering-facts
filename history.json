@@ -130,5 +130,11 @@
   "url": "https://dev.to/karanpulyala/delta-lake-change-data-feed-on-azure-databricks-readchangefeed-incremental-merge-and-the-3i8o",
   "title": "Delta Lake Change Data Feed on Azure Databricks: readChangeFeed, Incremental MERGE, and the Retention Traps",
   "source": "dev.to"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "https://medium.com/@learninghub984/databricks-interview-master-series-3-lakehouse-architecture-explained-09c849bb48c3",
+  "title": "Databricks Interview Master Series #3: Lakehouse Architecture Explained",
+  "source": "Medium"
  }
 ]
