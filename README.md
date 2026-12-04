@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[Databricks Interview Master Series #3: Lakehouse Architecture Explained](https://medium.com/@learninghub984/databricks-interview-master-series-3-lakehouse-architecture-explained-09c849bb48c3)** by Learninghub · *Medium*
+**[The Last Mile of the Lakehouse 2: Performance Tuning for Speed and Cost](https://medium.com/@lukasp_49331/the-last-mile-of-the-lakehouse-2-performance-tuning-for-speed-and-cost-973919e03f7d)** by Lukas Peterson · *Medium*
 
-> Introduction Continue reading on Medium »
+> This is the second entry in my series on state of the art Business Intelligence in Databricks. In the previous blog, I discussed several… Continue reading on Medium »
 
-**Quick fact (SQL):** RANK leaves gaps after ties (1,1,3), DENSE_RANK doesn't (1,1,2), and ROW_NUMBER always gives unique numbers (1,2,3).
+**Quick fact (Data Modeling):** SCD Type 1 overwrites old values; Type 2 adds a new row with effective dates and an is_current flag, so history is kept; Type 3 keeps a 'previous value' column.
 
-<sub>updated 2026-12-03</sub>
+<sub>updated 2026-12-04</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-03-75c9cb.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-04-f5198f.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

@@ -1,11 +1,11 @@
 {
- "date": "2026-12-03",
- "kind": "Interview question of the day",
+ "date": "2026-12-04",
+ "kind": "Read of the day",
  "source": "Medium",
- "title": "Databricks Interview Master Series #3: Lakehouse Architecture Explained",
- "url": "https://medium.com/@learninghub984/databricks-interview-master-series-3-lakehouse-architecture-explained-09c849bb48c3",
- "author": "Learninghub",
- "brief": "Introduction Continue reading on Medium »",
- "fact_topic": "SQL",
- "fact": "RANK leaves gaps after ties (1,1,3), DENSE_RANK doesn't (1,1,2), and ROW_NUMBER always gives unique numbers (1,2,3)."
+ "title": "The Last Mile of the Lakehouse 2: Performance Tuning for Speed and Cost",
+ "url": "https://medium.com/@lukasp_49331/the-last-mile-of-the-lakehouse-2-performance-tuning-for-speed-and-cost-973919e03f7d",
+ "author": "Lukas Peterson",
+ "brief": "This is the second entry in my series on state of the art Business Intelligence in Databricks. In the previous blog, I discussed several… Continue reading on Medium »",
+ "fact_topic": "Data Modeling",
+ "fact": "SCD Type 1 overwrites old values; Type 2 adds a new row with effective dates and an is_current flag, so history is kept; Type 3 keeps a 'previous value' column."
 }
