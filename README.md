@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[The Last Mile of the Lakehouse 2: Performance Tuning for Speed and Cost](https://medium.com/@lukasp_49331/the-last-mile-of-the-lakehouse-2-performance-tuning-for-speed-and-cost-973919e03f7d)** by Lukas Peterson · *Medium*
+**[Databricks Interview Master Series: Real-World Databricks Production Scenarios and Solutions](https://medium.com/@learninghub984/databricks-interview-master-series-real-world-databricks-production-scenarios-and-solutions-c2b42b2948b9)** by Learninghub · *Medium*
 
-> This is the second entry in my series on state of the art Business Intelligence in Databricks. In the previous blog, I discussed several… Continue reading on Medium »
+> Introduction Continue reading on Medium »
 
-**Quick fact (Data Modeling):** SCD Type 1 overwrites old values; Type 2 adds a new row with effective dates and an is_current flag, so history is kept; Type 3 keeps a 'previous value' column.
+**Quick fact (Data Engineering):** Idempotent pipelines produce the same result when re-run: use MERGE or overwrite by partition instead of blind appends, so retries and backfills never duplicate data.
 
-<sub>updated 2026-12-04</sub>
+<sub>updated 2026-12-05</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-04-f5198f.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-05-0d3567.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
