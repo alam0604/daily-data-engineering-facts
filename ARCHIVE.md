@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **23** across **18** days.
+Every daily pick so far: **24** across **19** days.
 
 
 ## 2026-12
 
+- [2026-12-05](archive/2026/12/2026-12-05.md): Databricks Interview Master Series: Real-World Databricks Production Scenarios and Solutions
 - [2026-12-04](archive/2026/12/2026-12-04.md): The Last Mile of the Lakehouse 2: Performance Tuning for Speed and Cost
 - [2026-12-03](archive/2026/12/2026-12-03.md): Databricks Interview Master Series #3: Lakehouse Architecture Explained
 - [2026-12-01](archive/2026/12/2026-12-01.md): Delta Lake Change Data Feed on Azure Databricks: readChangeFeed, Incremental MERGE, and the Retention Traps

@@ -247,5 +247,16 @@
   "brief": "This is the second entry in my series on state of the art Business Intelligence in Databricks. In the previous blog, I discussed several… Continue reading on Medium »",
   "fact_topic": "Data Modeling",
   "fact": "SCD Type 1 overwrites old values; Type 2 adds a new row with effective dates and an is_current flag, so history is kept; Type 3 keeps a 'previous value' column."
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "Interview question of the day",
+  "source": "Medium",
+  "title": "Databricks Interview Master Series: Real-World Databricks Production Scenarios and Solutions",
+  "url": "https://medium.com/@learninghub984/databricks-interview-master-series-real-world-databricks-production-scenarios-and-solutions-c2b42b2948b9",
+  "author": "Learninghub",
+  "brief": "Introduction Continue reading on Medium »",
+  "fact_topic": "Data Engineering",
+  "fact": "Idempotent pipelines produce the same result when re-run: use MERGE or overwrite by partition instead of blind appends, so retries and backfills never duplicate data."
  }
 ]
