@@ -258,5 +258,16 @@
   "brief": "Introduction Continue reading on Medium »",
   "fact_topic": "Data Engineering",
   "fact": "Idempotent pipelines produce the same result when re-run: use MERGE or overwrite by partition instead of blind appends, so retries and backfills never duplicate data."
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "Read of the day",
+  "source": "Medium",
+  "title": "Why Your Spark Window Functions Are Slow",
+  "url": "https://medium.com/datawisecode/why-your-spark-window-functions-are-slow-068ba4efeae6",
+  "author": "Dipak Shaw",
+  "brief": "Inside WindowExec, ROWS vs. RANGE, memory spills, and the Top-K optimization that can reduce unnecessary work. Continue reading on DataWiseCode »",
+  "fact_topic": "File Formats",
+  "fact": "Parquet is columnar with per-row-group min/max statistics, so engines can skip data. CSV has no schema or stats; Avro is row-based and good for streaming and schema evolution."
  }
 ]

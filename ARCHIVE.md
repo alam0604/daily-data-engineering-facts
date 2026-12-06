@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **24** across **19** days.
+Every daily pick so far: **25** across **20** days.
 
 
 ## 2026-12
 
+- [2026-12-06](archive/2026/12/2026-12-06.md): Why Your Spark Window Functions Are Slow
 - [2026-12-05](archive/2026/12/2026-12-05.md): Databricks Interview Master Series: Real-World Databricks Production Scenarios and Solutions
 - [2026-12-04](archive/2026/12/2026-12-04.md): The Last Mile of the Lakehouse 2: Performance Tuning for Speed and Cost
 - [2026-12-03](archive/2026/12/2026-12-03.md): Databricks Interview Master Series #3: Lakehouse Architecture Explained
