@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[Databricks Interview Master Series: Real-World Databricks Production Scenarios and Solutions](https://medium.com/@learninghub984/databricks-interview-master-series-real-world-databricks-production-scenarios-and-solutions-c2b42b2948b9)** by Learninghub · *Medium*
+**[Why Your Spark Window Functions Are Slow](https://medium.com/datawisecode/why-your-spark-window-functions-are-slow-068ba4efeae6)** by Dipak Shaw · *Medium*
 
-> Introduction Continue reading on Medium »
+> Inside WindowExec, ROWS vs. RANGE, memory spills, and the Top-K optimization that can reduce unnecessary work. Continue reading on DataWiseCode »
 
-**Quick fact (Data Engineering):** Idempotent pipelines produce the same result when re-run: use MERGE or overwrite by partition instead of blind appends, so retries and backfills never duplicate data.
+**Quick fact (File Formats):** Parquet is columnar with per-row-group min/max statistics, so engines can skip data. CSV has no schema or stats; Avro is row-based and good for streaming and schema evolution.
 
-<sub>updated 2026-12-05</sub>
+<sub>updated 2026-12-06</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-05-0d3567.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-06-8d03cd.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

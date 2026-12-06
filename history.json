@@ -148,5 +148,11 @@
   "url": "https://medium.com/@learninghub984/databricks-interview-master-series-real-world-databricks-production-scenarios-and-solutions-c2b42b2948b9",
   "title": "Databricks Interview Master Series: Real-World Databricks Production Scenarios and Solutions",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "https://medium.com/datawisecode/why-your-spark-window-functions-are-slow-068ba4efeae6",
+  "title": "Why Your Spark Window Functions Are Slow",
+  "source": "Medium"
  }
 ]
