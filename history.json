@@ -154,5 +154,11 @@
   "url": "https://medium.com/datawisecode/why-your-spark-window-functions-are-slow-068ba4efeae6",
   "title": "Why Your Spark Window Functions Are Slow",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "https://dev.to/rohit_sharma_301378/understanding-spilling-to-disk-in-apache-spark-why-it-happens-and-how-to-optimize-it-4o09",
+  "title": "Understanding Spilling to Disk in Apache Spark: Why It Happens and How to Optimize It",
+  "source": "dev.to"
  }
 ]

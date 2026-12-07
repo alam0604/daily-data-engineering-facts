@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[Why Your Spark Window Functions Are Slow](https://medium.com/datawisecode/why-your-spark-window-functions-are-slow-068ba4efeae6)** by Dipak Shaw · *Medium*
+**[Understanding Spilling to Disk in Apache Spark: Why It Happens and How to Optimize It](https://dev.to/rohit_sharma_301378/understanding-spilling-to-disk-in-apache-spark-why-it-happens-and-how-to-optimize-it-4o09)** by Rohit Sharma · *dev.to*
 
-> Inside WindowExec, ROWS vs. RANGE, memory spills, and the Top-K optimization that can reduce unnecessary work. Continue reading on DataWiseCode »
+> Have you ever opened the Apache Spark UI and noticed a metric called Bytes Spilled to Disk? If you...
 
-**Quick fact (File Formats):** Parquet is columnar with per-row-group min/max statistics, so engines can skip data. CSV has no schema or stats; Avro is row-based and good for streaming and schema evolution.
+**Quick fact (Spark Architecture):** A Spark application has one driver and many executors. The driver builds the DAG, splits it into stages and tasks, and schedules tasks on executors; executors run tasks and cache data. Lose the driver and the whole app dies.
 
-<sub>updated 2026-12-06</sub>
+<sub>updated 2026-12-07</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-06-8d03cd.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-07-28b906.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
