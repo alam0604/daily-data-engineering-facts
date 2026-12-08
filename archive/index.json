@@ -280,5 +280,16 @@
   "brief": "Have you ever opened the Apache Spark UI and noticed a metric called Bytes Spilled to Disk? If you...",
   "fact_topic": "Spark Architecture",
   "fact": "A Spark application has one driver and many executors. The driver builds the DAG, splits it into stages and tasks, and schedules tasks on executors; executors run tasks and cache data. Lose the driver and the whole app dies."
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "Read of the day",
+  "source": "Medium",
+  "title": "Unit tests, part 3: notebook, pipeline and golden-snapshot tests, and the same tests on an Azure…",
+  "url": "https://medium.com/@data_engineering_0216/unit-tests-part-3-notebook-pipeline-and-golden-snapshot-tests-and-the-same-tests-on-an-azure-9767abf45e75",
+  "author": "Viral Patel",
+  "brief": "Testing a PySpark notebook and a declarative pipeline with Dbx → Xs Local’s New test dialog, catching a changed number with a golden… Continue reading on Medium »",
+  "fact_topic": "Spark Architecture",
+  "fact": "A job becomes stages at every shuffle boundary (wide dependency). Inside a stage, narrow transformations are pipelined, and each stage runs one task per partition."
  }
 ]
