@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[Understanding Spilling to Disk in Apache Spark: Why It Happens and How to Optimize It](https://dev.to/rohit_sharma_301378/understanding-spilling-to-disk-in-apache-spark-why-it-happens-and-how-to-optimize-it-4o09)** by Rohit Sharma · *dev.to*
+**[Unit tests, part 3: notebook, pipeline and golden-snapshot tests, and the same tests on an Azure…](https://medium.com/@data_engineering_0216/unit-tests-part-3-notebook-pipeline-and-golden-snapshot-tests-and-the-same-tests-on-an-azure-9767abf45e75)** by Viral Patel · *Medium*
 
-> Have you ever opened the Apache Spark UI and noticed a metric called Bytes Spilled to Disk? If you...
+> Testing a PySpark notebook and a declarative pipeline with Dbx → Xs Local’s New test dialog, catching a changed number with a golden… Continue reading on Medium »
 
-**Quick fact (Spark Architecture):** A Spark application has one driver and many executors. The driver builds the DAG, splits it into stages and tasks, and schedules tasks on executors; executors run tasks and cache data. Lose the driver and the whole app dies.
+**Quick fact (Spark Architecture):** A job becomes stages at every shuffle boundary (wide dependency). Inside a stage, narrow transformations are pipelined, and each stage runs one task per partition.
 
-<sub>updated 2026-12-07</sub>
+<sub>updated 2026-12-08</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-07-28b906.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-08-f7555a.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

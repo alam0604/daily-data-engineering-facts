@@ -160,5 +160,11 @@
   "url": "https://dev.to/rohit_sharma_301378/understanding-spilling-to-disk-in-apache-spark-why-it-happens-and-how-to-optimize-it-4o09",
   "title": "Understanding Spilling to Disk in Apache Spark: Why It Happens and How to Optimize It",
   "source": "dev.to"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "https://medium.com/@data_engineering_0216/unit-tests-part-3-notebook-pipeline-and-golden-snapshot-tests-and-the-same-tests-on-an-azure-9767abf45e75",
+  "title": "Unit tests, part 3: notebook, pipeline and golden-snapshot tests, and the same tests on an Azure…",
+  "source": "Medium"
  }
 ]
