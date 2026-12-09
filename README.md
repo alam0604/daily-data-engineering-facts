@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[Unit tests, part 3: notebook, pipeline and golden-snapshot tests, and the same tests on an Azure…](https://medium.com/@data_engineering_0216/unit-tests-part-3-notebook-pipeline-and-golden-snapshot-tests-and-the-same-tests-on-an-azure-9767abf45e75)** by Viral Patel · *Medium*
+**[Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…](https://medium.com/@sriwworldofcoding/tumbling-window-trigger-vs-schedule-trigger-the-adf-question-that-exposes-who-really-understands-e1373bc452d5)** by Sriw World of Coding · *Medium*
 
-> Testing a PySpark notebook and a declarative pipeline with Dbx → Xs Local’s New test dialog, catching a changed number with a golden… Continue reading on Medium »
+> 🔥 Same Clock, Two Completely Different Machines Continue reading on Medium »
 
-**Quick fact (Spark Architecture):** A job becomes stages at every shuffle boundary (wide dependency). Inside a stage, narrow transformations are pipelined, and each stage runs one task per partition.
+**Quick fact (Spark Internals):** Transformations are lazy. Nothing runs until an action (count, collect, write, show) is called, which lets Catalyst optimise the whole plan before execution.
 
-<sub>updated 2026-12-08</sub>
+<sub>updated 2026-12-09</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-08-f7555a.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-09-0e619e.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

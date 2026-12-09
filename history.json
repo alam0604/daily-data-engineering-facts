@@ -166,5 +166,11 @@
   "url": "https://medium.com/@data_engineering_0216/unit-tests-part-3-notebook-pipeline-and-golden-snapshot-tests-and-the-same-tests-on-an-azure-9767abf45e75",
   "title": "Unit tests, part 3: notebook, pipeline and golden-snapshot tests, and the same tests on an Azure…",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "https://medium.com/@sriwworldofcoding/tumbling-window-trigger-vs-schedule-trigger-the-adf-question-that-exposes-who-really-understands-e1373bc452d5",
+  "title": "Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…",
+  "source": "Medium"
  }
 ]
