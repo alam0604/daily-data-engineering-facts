@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **27** across **22** days.
+Every daily pick so far: **28** across **23** days.
 
 
 ## 2026-12
 
+- [2026-12-09](archive/2026/12/2026-12-09.md): Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…
 - [2026-12-08](archive/2026/12/2026-12-08.md): Unit tests, part 3: notebook, pipeline and golden-snapshot tests, and the same tests on an Azure…
 - [2026-12-07](archive/2026/12/2026-12-07.md): Understanding Spilling to Disk in Apache Spark: Why It Happens and How to Optimize It
 - [2026-12-06](archive/2026/12/2026-12-06.md): Why Your Spark Window Functions Are Slow

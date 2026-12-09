@@ -291,5 +291,16 @@
   "brief": "Testing a PySpark notebook and a declarative pipeline with Dbx → Xs Local’s New test dialog, catching a changed number with a golden… Continue reading on Medium »",
   "fact_topic": "Spark Architecture",
   "fact": "A job becomes stages at every shuffle boundary (wide dependency). Inside a stage, narrow transformations are pipelined, and each stage runs one task per partition."
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "Interview question of the day",
+  "source": "Medium",
+  "title": "Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…",
+  "url": "https://medium.com/@sriwworldofcoding/tumbling-window-trigger-vs-schedule-trigger-the-adf-question-that-exposes-who-really-understands-e1373bc452d5",
+  "author": "Sriw World of Coding",
+  "brief": "🔥 Same Clock, Two Completely Different Machines Continue reading on Medium »",
+  "fact_topic": "Spark Internals",
+  "fact": "Transformations are lazy. Nothing runs until an action (count, collect, write, show) is called, which lets Catalyst optimise the whole plan before execution."
  }
 ]
