@@ -172,5 +172,11 @@
   "url": "https://medium.com/@sriwworldofcoding/tumbling-window-trigger-vs-schedule-trigger-the-adf-question-that-exposes-who-really-understands-e1373bc452d5",
   "title": "Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://medium.com/@sharma1997pushpak/spark-tuning-for-the-databricks-exam-shuffle-partitions-broadcast-join-threshold-and-aqe-cf6ee3f151b1",
+  "title": "Spark Tuning for the Databricks Exam: Shuffle Partitions, Broadcast Join Threshold and AQE…",
+  "source": "Medium"
  }
 ]
