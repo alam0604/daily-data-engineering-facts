@@ -313,5 +313,16 @@
   "brief": "Episode 20 of a free Databricks Data Engineer Associate 2027 course. What you can and cannot set on serverless, then 3 million rows in a… Continue reading on Medium »",
   "fact_topic": "Spark Internals",
   "fact": "Catalyst optimises queries in four phases: analysis, logical optimisation, physical planning and code generation. Tungsten then runs whole-stage codegen, fusing operators into one JVM function."
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "Interview question of the day",
+  "source": "Medium",
+  "title": "Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…",
+  "url": "https://medium.com/codex/tumbling-window-trigger-vs-schedule-trigger-the-adf-question-that-exposes-who-really-understands-e1373bc452d5",
+  "author": "Sriw World of Coding",
+  "brief": "🔥 Same Clock, Two Completely Different Machines Continue reading on CodeX »",
+  "fact_topic": "Spark Internals",
+  "fact": "Narrow transformations (map, filter, union) need no data movement. Wide ones (groupBy, join, distinct, repartition) trigger a shuffle, the most expensive operation in Spark."
  }
 ]
