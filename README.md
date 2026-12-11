@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[Spark Tuning for the Databricks Exam: Shuffle Partitions, Broadcast Join Threshold and AQE…](https://medium.com/@sharma1997pushpak/spark-tuning-for-the-databricks-exam-shuffle-partitions-broadcast-join-threshold-and-aqe-cf6ee3f151b1)** by Pushpak Sharma · *Medium*
+**[Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…](https://medium.com/codex/tumbling-window-trigger-vs-schedule-trigger-the-adf-question-that-exposes-who-really-understands-e1373bc452d5)** by Sriw World of Coding · *Medium*
 
-> Episode 20 of a free Databricks Data Engineer Associate 2027 course. What you can and cannot set on serverless, then 3 million rows in a… Continue reading on Medium »
+> 🔥 Same Clock, Two Completely Different Machines Continue reading on CodeX »
 
-**Quick fact (Spark Internals):** Catalyst optimises queries in four phases: analysis, logical optimisation, physical planning and code generation. Tungsten then runs whole-stage codegen, fusing operators into one JVM function.
+**Quick fact (Spark Internals):** Narrow transformations (map, filter, union) need no data movement. Wide ones (groupBy, join, distinct, repartition) trigger a shuffle, the most expensive operation in Spark.
 
-<sub>updated 2026-12-10</sub>
+<sub>updated 2026-12-11</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-10-e2ce29.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-11-741162.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
