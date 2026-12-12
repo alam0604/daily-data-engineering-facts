@@ -184,5 +184,11 @@
   "url": "https://medium.com/codex/tumbling-window-trigger-vs-schedule-trigger-the-adf-question-that-exposes-who-really-understands-e1373bc452d5",
   "title": "Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-12",
+  "url": "https://vishaltaneja100.medium.com/the-same-inner-join-in-sql-and-pyspark-explained-row-by-row-0fbe5edb8249",
+  "title": "The Same Inner Join in SQL and PySpark, Explained Row by Row",
+  "source": "Medium"
  }
 ]

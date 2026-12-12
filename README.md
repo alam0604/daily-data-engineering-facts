@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…](https://medium.com/codex/tumbling-window-trigger-vs-schedule-trigger-the-adf-question-that-exposes-who-really-understands-e1373bc452d5)** by Sriw World of Coding · *Medium*
+**[The Same Inner Join in SQL and PySpark, Explained Row by Row](https://vishaltaneja100.medium.com/the-same-inner-join-in-sql-and-pyspark-explained-row-by-row-0fbe5edb8249)** by PySpark.in · *Medium*
 
-> 🔥 Same Clock, Two Completely Different Machines Continue reading on CodeX »
+> Orders 101, 102 and 103 reference customer IDs 1, 1 and 3. The customer table has (1, Ada) and (2, Lin). Return order ID and name for… Continue reading on Medium »
 
-**Quick fact (Spark Internals):** Narrow transformations (map, filter, union) need no data movement. Wide ones (groupBy, join, distinct, repartition) trigger a shuffle, the most expensive operation in Spark.
+**Quick fact (Spark Internals):** spark.sql.shuffle.partitions defaults to 200. On small data that means 200 tiny tasks; on huge data it means giant ones. AQE can coalesce them automatically at runtime.
 
-<sub>updated 2026-12-11</sub>
+<sub>updated 2026-12-12</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-11-741162.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-12-c425ac.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
