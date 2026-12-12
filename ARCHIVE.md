@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **30** across **25** days.
+Every daily pick so far: **31** across **26** days.
 
 
 ## 2026-12
 
+- [2026-12-12](archive/2026/12/2026-12-12.md): The Same Inner Join in SQL and PySpark, Explained Row by Row
 - [2026-12-11](archive/2026/12/2026-12-11.md): Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…
 - [2026-12-10](archive/2026/12/2026-12-10.md): Spark Tuning for the Databricks Exam: Shuffle Partitions, Broadcast Join Threshold and AQE…
 - [2026-12-09](archive/2026/12/2026-12-09.md): Tumbling Window Trigger vs Schedule Trigger: The ADF Question That Exposes Who Really Understands…
