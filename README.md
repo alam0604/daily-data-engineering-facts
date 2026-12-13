@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[The Same Inner Join in SQL and PySpark, Explained Row by Row](https://vishaltaneja100.medium.com/the-same-inner-join-in-sql-and-pyspark-explained-row-by-row-0fbe5edb8249)** by PySpark.in · *Medium*
+**[Why You Know PySpark but Still Fail Spark Interviews (and How to Fix It)](https://medium.com/@sriwworldofcoding/why-you-know-pyspark-but-still-fail-spark-interviews-and-how-to-fix-it-c136f939989e)** by Sriw World of Coding · *Medium*
 
-> Orders 101, 102 and 103 reference customer IDs 1, 1 and 3. The customer table has (1, Ada) and (2, Lin). Return order ID and name for… Continue reading on Medium »
+> You have written PySpark for months. You can join, filter, aggregate and write Parquet without looking anything up. Then an interviewer… Continue reading on Medium »
 
-**Quick fact (Spark Internals):** spark.sql.shuffle.partitions defaults to 200. On small data that means 200 tiny tasks; on huge data it means giant ones. AQE can coalesce them automatically at runtime.
+**Quick fact (Spark Internals):** Adaptive Query Execution (on by default since Spark 3.2) re-optimises at runtime: it coalesces shuffle partitions, switches sort-merge joins to broadcast joins, and splits skewed partitions.
 
-<sub>updated 2026-12-12</sub>
+<sub>updated 2026-12-13</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-12-c425ac.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-13-a7562c.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
