@@ -196,5 +196,11 @@
   "url": "https://medium.com/@sriwworldofcoding/why-you-know-pyspark-but-still-fail-spark-interviews-and-how-to-fix-it-c136f939989e",
   "title": "Why You Know PySpark but Still Fail Spark Interviews (and How to Fix It)",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-14",
+  "url": "https://dev.to/aniketsoni/stop-overusing-broadcast-joins-to-fix-spark-shuffles-1blb",
+  "title": "Stop Overusing Broadcast Joins to Fix Spark Shuffles",
+  "source": "dev.to"
  }
 ]

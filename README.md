@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[Why You Know PySpark but Still Fail Spark Interviews (and How to Fix It)](https://medium.com/@sriwworldofcoding/why-you-know-pyspark-but-still-fail-spark-interviews-and-how-to-fix-it-c136f939989e)** by Sriw World of Coding · *Medium*
+**[Stop Overusing Broadcast Joins to Fix Spark Shuffles](https://dev.to/aniketsoni/stop-overusing-broadcast-joins-to-fix-spark-shuffles-1blb)** by Aniket Abhishek Soni · *dev.to*
 
-> You have written PySpark for months. You can join, filter, aggregate and write Parquet without looking anything up. Then an interviewer… Continue reading on Medium »
+> Forcing a broadcast join is the single most common "quick fix" that eventually turns a stable data...
 
-**Quick fact (Spark Internals):** Adaptive Query Execution (on by default since Spark 3.2) re-optimises at runtime: it coalesces shuffle partitions, switches sort-merge joins to broadcast joins, and splits skewed partitions.
+**Quick fact (Spark Internals):** Executor memory is split into execution memory (shuffles, joins, sorts) and storage memory (cache). Under unified memory management they borrow from each other; execution can evict cached blocks.
 
-<sub>updated 2026-12-13</sub>
+<sub>updated 2026-12-14</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-13-a7562c.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-14-7a0d17.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

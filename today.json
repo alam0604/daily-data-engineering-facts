@@ -1,11 +1,11 @@
 {
- "date": "2026-12-13",
- "kind": "Interview question of the day",
- "source": "Medium",
- "title": "Why You Know PySpark but Still Fail Spark Interviews (and How to Fix It)",
- "url": "https://medium.com/@sriwworldofcoding/why-you-know-pyspark-but-still-fail-spark-interviews-and-how-to-fix-it-c136f939989e",
- "author": "Sriw World of Coding",
- "brief": "You have written PySpark for months. You can join, filter, aggregate and write Parquet without looking anything up. Then an interviewer… Continue reading on Medium »",
+ "date": "2026-12-14",
+ "kind": "Read of the day",
+ "source": "dev.to",
+ "title": "Stop Overusing Broadcast Joins to Fix Spark Shuffles",
+ "url": "https://dev.to/aniketsoni/stop-overusing-broadcast-joins-to-fix-spark-shuffles-1blb",
+ "author": "Aniket Abhishek Soni",
+ "brief": "Forcing a broadcast join is the single most common \"quick fix\" that eventually turns a stable data...",
  "fact_topic": "Spark Internals",
- "fact": "Adaptive Query Execution (on by default since Spark 3.2) re-optimises at runtime: it coalesces shuffle partitions, switches sort-merge joins to broadcast joins, and splits skewed partitions."
+ "fact": "Executor memory is split into execution memory (shuffles, joins, sorts) and storage memory (cache). Under unified memory management they borrow from each other; execution can evict cached blocks."
 }
