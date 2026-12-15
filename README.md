@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[Stop Overusing Broadcast Joins to Fix Spark Shuffles](https://dev.to/aniketsoni/stop-overusing-broadcast-joins-to-fix-spark-shuffles-1blb)** by Aniket Abhishek Soni · *dev.to*
+**[The 3 Integration Runtimes in Azure Data Factory: Pick the Wrong One and Your Pipeline Never Runs](https://medium.com/lets-code-future/the-3-integration-runtimes-in-azure-data-factory-pick-the-wrong-one-and-your-pipeline-never-runs-7eac6bb3a287)** by Sriw World of Coding · *Medium*
 
-> Forcing a broadcast join is the single most common "quick fix" that eventually turns a stable data...
+> 🔥 The Setting That Silently Breaks Every Pipeline Continue reading on Let’s Code Future »
 
-**Quick fact (Spark Internals):** Executor memory is split into execution memory (shuffles, joins, sorts) and storage memory (cache). Under unified memory management they borrow from each other; execution can evict cached blocks.
+**Quick fact (Spark Internals):** Sort-merge join is Spark's default for two large tables: both sides are shuffled by key, sorted, then merged. Broadcast hash join skips the shuffle when one side is small.
 
-<sub>updated 2026-12-14</sub>
+<sub>updated 2026-12-16</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-14-7a0d17.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-16-299873.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

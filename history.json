@@ -202,5 +202,11 @@
   "url": "https://dev.to/aniketsoni/stop-overusing-broadcast-joins-to-fix-spark-shuffles-1blb",
   "title": "Stop Overusing Broadcast Joins to Fix Spark Shuffles",
   "source": "dev.to"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "https://medium.com/lets-code-future/the-3-integration-runtimes-in-azure-data-factory-pick-the-wrong-one-and-your-pipeline-never-runs-7eac6bb3a287",
+  "title": "The 3 Integration Runtimes in Azure Data Factory: Pick the Wrong One and Your Pipeline Never Runs",
+  "source": "Medium"
  }
 ]
