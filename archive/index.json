@@ -357,5 +357,16 @@
   "brief": "Forcing a broadcast join is the single most common \"quick fix\" that eventually turns a stable data...",
   "fact_topic": "Spark Internals",
   "fact": "Executor memory is split into execution memory (shuffles, joins, sorts) and storage memory (cache). Under unified memory management they borrow from each other; execution can evict cached blocks."
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "Read of the day",
+  "source": "Medium",
+  "title": "The 3 Integration Runtimes in Azure Data Factory: Pick the Wrong One and Your Pipeline Never Runs",
+  "url": "https://medium.com/lets-code-future/the-3-integration-runtimes-in-azure-data-factory-pick-the-wrong-one-and-your-pipeline-never-runs-7eac6bb3a287",
+  "author": "Sriw World of Coding",
+  "brief": "🔥 The Setting That Silently Breaks Every Pipeline Continue reading on Let’s Code Future »",
+  "fact_topic": "Spark Internals",
+  "fact": "Sort-merge join is Spark's default for two large tables: both sides are shuffled by key, sorted, then merged. Broadcast hash join skips the shuffle when one side is small."
  }
 ]

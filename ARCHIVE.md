@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **33** across **28** days.
+Every daily pick so far: **34** across **29** days.
 
 
 ## 2026-12
 
+- [2026-12-16](archive/2026/12/2026-12-16.md): The 3 Integration Runtimes in Azure Data Factory: Pick the Wrong One and Your Pipeline Never Runs
 - [2026-12-14](archive/2026/12/2026-12-14.md): Stop Overusing Broadcast Joins to Fix Spark Shuffles
 - [2026-12-13](archive/2026/12/2026-12-13.md): Why You Know PySpark but Still Fail Spark Interviews (and How to Fix It)
 - [2026-12-12](archive/2026/12/2026-12-12.md): The Same Inner Join in SQL and PySpark, Explained Row by Row
