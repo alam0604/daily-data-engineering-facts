@@ -368,5 +368,16 @@
   "brief": "🔥 The Setting That Silently Breaks Every Pipeline Continue reading on Let’s Code Future »",
   "fact_topic": "Spark Internals",
   "fact": "Sort-merge join is Spark's default for two large tables: both sides are shuffled by key, sorted, then merged. Broadcast hash join skips the shuffle when one side is small."
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "Interview question of the day",
+  "source": "Medium",
+  "title": "Azure Data Engineer Interview Question - The Copy Activity: ADF’s Most-Used Feature That Most…",
+  "url": "https://medium.com/@sriwworldofcoding/azure-data-engineer-interview-question-the-copy-activity-adfs-most-used-feature-that-most-8227d5a10dc4",
+  "author": "Sriw World of Coding",
+  "brief": "If Azure Data Factory had a “most valuable player,” it would be the Copy Activity, hands down. It’s the single most-used component in… Continue reading on Medium »",
+  "fact_topic": "Spark Internals",
+  "fact": "Dynamic Partition Pruning (Spark 3.0+) pushes a filter from a dimension table into the scan of a partitioned fact table at runtime, so unneeded partitions are never read."
  }
 ]
