@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[The 3 Integration Runtimes in Azure Data Factory: Pick the Wrong One and Your Pipeline Never Runs](https://medium.com/lets-code-future/the-3-integration-runtimes-in-azure-data-factory-pick-the-wrong-one-and-your-pipeline-never-runs-7eac6bb3a287)** by Sriw World of Coding · *Medium*
+**[Azure Data Engineer Interview Question - The Copy Activity: ADF’s Most-Used Feature That Most…](https://medium.com/@sriwworldofcoding/azure-data-engineer-interview-question-the-copy-activity-adfs-most-used-feature-that-most-8227d5a10dc4)** by Sriw World of Coding · *Medium*
 
-> 🔥 The Setting That Silently Breaks Every Pipeline Continue reading on Let’s Code Future »
+> If Azure Data Factory had a “most valuable player,” it would be the Copy Activity, hands down. It’s the single most-used component in… Continue reading on Medium »
 
-**Quick fact (Spark Internals):** Sort-merge join is Spark's default for two large tables: both sides are shuffled by key, sorted, then merged. Broadcast hash join skips the shuffle when one side is small.
+**Quick fact (Spark Internals):** Dynamic Partition Pruning (Spark 3.0+) pushes a filter from a dimension table into the scan of a partitioned fact table at runtime, so unneeded partitions are never read.
 
-<sub>updated 2026-12-16</sub>
+<sub>updated 2026-12-17</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-16-299873.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-17-4e955e.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

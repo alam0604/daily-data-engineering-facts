@@ -208,5 +208,11 @@
   "url": "https://medium.com/lets-code-future/the-3-integration-runtimes-in-azure-data-factory-pick-the-wrong-one-and-your-pipeline-never-runs-7eac6bb3a287",
   "title": "The 3 Integration Runtimes in Azure Data Factory: Pick the Wrong One and Your Pipeline Never Runs",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "https://medium.com/@sriwworldofcoding/azure-data-engineer-interview-question-the-copy-activity-adfs-most-used-feature-that-most-8227d5a10dc4",
+  "title": "Azure Data Engineer Interview Question - The Copy Activity: ADF’s Most-Used Feature That Most…",
+  "source": "Medium"
  }
 ]
