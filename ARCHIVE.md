@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **35** across **30** days.
+Every daily pick so far: **36** across **31** days.
 
 
 ## 2026-12
 
+- [2026-12-18](archive/2026/12/2026-12-18.md): Your Direct Lake report didn't get slow. It stopped being Direct Lake.
 - [2026-12-17](archive/2026/12/2026-12-17.md): Azure Data Engineer Interview Question - The Copy Activity: ADF’s Most-Used Feature That Most…
 - [2026-12-16](archive/2026/12/2026-12-16.md): The 3 Integration Runtimes in Azure Data Factory: Pick the Wrong One and Your Pipeline Never Runs
 - [2026-12-14](archive/2026/12/2026-12-14.md): Stop Overusing Broadcast Joins to Fix Spark Shuffles

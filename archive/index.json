@@ -379,5 +379,16 @@
   "brief": "If Azure Data Factory had a “most valuable player,” it would be the Copy Activity, hands down. It’s the single most-used component in… Continue reading on Medium »",
   "fact_topic": "Spark Internals",
   "fact": "Dynamic Partition Pruning (Spark 3.0+) pushes a filter from a dimension table into the scan of a partitioned fact table at runtime, so unneeded partitions are never read."
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "Read of the day",
+  "source": "dev.to",
+  "title": "Your Direct Lake report didn't get slow. It stopped being Direct Lake.",
+  "url": "https://dev.to/gyanai/your-direct-lake-report-didnt-get-slow-it-stopped-being-direct-lake-3g4b",
+  "author": "Gyan AI",
+  "brief": "A Direct Lake semantic model is fast because it reads Delta columns straight out of OneLake. No...",
+  "fact_topic": "Spark Internals",
+  "fact": "Speculative execution (spark.speculation) launches duplicate copies of slow tasks on other executors and keeps whichever finishes first. Useful for straggler nodes, not for data skew."
  }
 ]
