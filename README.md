@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[Azure Data Engineer Interview Question - The Copy Activity: ADF’s Most-Used Feature That Most…](https://medium.com/@sriwworldofcoding/azure-data-engineer-interview-question-the-copy-activity-adfs-most-used-feature-that-most-8227d5a10dc4)** by Sriw World of Coding · *Medium*
+**[Your Direct Lake report didn't get slow. It stopped being Direct Lake.](https://dev.to/gyanai/your-direct-lake-report-didnt-get-slow-it-stopped-being-direct-lake-3g4b)** by Gyan AI · *dev.to*
 
-> If Azure Data Factory had a “most valuable player,” it would be the Copy Activity, hands down. It’s the single most-used component in… Continue reading on Medium »
+> A Direct Lake semantic model is fast because it reads Delta columns straight out of OneLake. No...
 
-**Quick fact (Spark Internals):** Dynamic Partition Pruning (Spark 3.0+) pushes a filter from a dimension table into the scan of a partitioned fact table at runtime, so unneeded partitions are never read.
+**Quick fact (Spark Internals):** Speculative execution (spark.speculation) launches duplicate copies of slow tasks on other executors and keeps whichever finishes first. Useful for straggler nodes, not for data skew.
 
-<sub>updated 2026-12-17</sub>
+<sub>updated 2026-12-18</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-17-4e955e.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-18-b99bdc.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
