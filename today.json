@@ -1,11 +1,11 @@
 {
- "date": "2026-12-18",
- "kind": "Read of the day",
- "source": "dev.to",
- "title": "Your Direct Lake report didn't get slow. It stopped being Direct Lake.",
- "url": "https://dev.to/gyanai/your-direct-lake-report-didnt-get-slow-it-stopped-being-direct-lake-3g4b",
- "author": "Gyan AI",
- "brief": "A Direct Lake semantic model is fast because it reads Delta columns straight out of OneLake. No...",
+ "date": "2026-12-19",
+ "kind": "Interview question of the day",
+ "source": "Medium",
+ "title": "Pyspark Interview Questions & Answers for Data Enginners",
+ "url": "https://medium.com/@hachion.trainings/pyspark-interview-questions-answers-for-data-enginners-f7f9e388d7fd",
+ "author": "Hachion Trainings",
+ "brief": "🚀 Working with Big Data? Your PySpark Knowledge Needs to Go Beyond Python! Continue reading on Medium »",
  "fact_topic": "Spark Internals",
- "fact": "Speculative execution (spark.speculation) launches duplicate copies of slow tasks on other executors and keeps whichever finishes first. Useful for straggler nodes, not for data skew."
+ "fact": "The DAG scheduler handles stages; the task scheduler sends tasks to executors. Data locality levels, best to worst: PROCESS_LOCAL, NODE_LOCAL, RACK_LOCAL, ANY."
 }

@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[Your Direct Lake report didn't get slow. It stopped being Direct Lake.](https://dev.to/gyanai/your-direct-lake-report-didnt-get-slow-it-stopped-being-direct-lake-3g4b)** by Gyan AI · *dev.to*
+**[Pyspark Interview Questions & Answers for Data Enginners](https://medium.com/@hachion.trainings/pyspark-interview-questions-answers-for-data-enginners-f7f9e388d7fd)** by Hachion Trainings · *Medium*
 
-> A Direct Lake semantic model is fast because it reads Delta columns straight out of OneLake. No...
+> 🚀 Working with Big Data? Your PySpark Knowledge Needs to Go Beyond Python! Continue reading on Medium »
 
-**Quick fact (Spark Internals):** Speculative execution (spark.speculation) launches duplicate copies of slow tasks on other executors and keeps whichever finishes first. Useful for straggler nodes, not for data skew.
+**Quick fact (Spark Internals):** The DAG scheduler handles stages; the task scheduler sends tasks to executors. Data locality levels, best to worst: PROCESS_LOCAL, NODE_LOCAL, RACK_LOCAL, ANY.
 
-<sub>updated 2026-12-18</sub>
+<sub>updated 2026-12-19</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-18-b99bdc.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-19-072cd8.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
