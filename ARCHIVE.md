@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **36** across **31** days.
+Every daily pick so far: **37** across **32** days.
 
 
 ## 2026-12
 
+- [2026-12-19](archive/2026/12/2026-12-19.md): Pyspark Interview Questions & Answers for Data Enginners
 - [2026-12-18](archive/2026/12/2026-12-18.md): Your Direct Lake report didn't get slow. It stopped being Direct Lake.
 - [2026-12-17](archive/2026/12/2026-12-17.md): Azure Data Engineer Interview Question - The Copy Activity: ADF’s Most-Used Feature That Most…
 - [2026-12-16](archive/2026/12/2026-12-16.md): The 3 Integration Runtimes in Azure Data Factory: Pick the Wrong One and Your Pipeline Never Runs
