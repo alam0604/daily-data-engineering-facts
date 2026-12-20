@@ -1,11 +1,11 @@
 {
- "date": "2026-12-19",
- "kind": "Interview question of the day",
- "source": "Medium",
- "title": "Pyspark Interview Questions & Answers for Data Enginners",
- "url": "https://medium.com/@hachion.trainings/pyspark-interview-questions-answers-for-data-enginners-f7f9e388d7fd",
- "author": "Hachion Trainings",
- "brief": "🚀 Working with Big Data? Your PySpark Knowledge Needs to Go Beyond Python! Continue reading on Medium »",
+ "date": "2026-12-20",
+ "kind": "Read of the day",
+ "source": "dev.to",
+ "title": "AUTO CDC Deletes Stop at Bronze in a Multi-Hop Pipeline",
+ "url": "https://dev.to/oieduardorabelo/auto-cdc-deletes-stop-at-bronze-in-a-multi-hop-pipeline-anh",
+ "author": "Eduardo Rabelo",
+ "brief": "Why deletes reach bronze but never reach silver when every hop runs in one Lakeflow Spark Declarative...",
  "fact_topic": "Spark Internals",
- "fact": "The DAG scheduler handles stages; the task scheduler sends tasks to executors. Data locality levels, best to worst: PROCESS_LOCAL, NODE_LOCAL, RACK_LOCAL, ANY."
+ "fact": "Lineage is how Spark recovers lost partitions: it recomputes them from their parent RDDs. Very long lineage chains (iterative jobs) are cut with checkpoint()."
 }

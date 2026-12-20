@@ -226,5 +226,11 @@
   "url": "https://medium.com/@hachion.trainings/pyspark-interview-questions-answers-for-data-enginners-f7f9e388d7fd",
   "title": "Pyspark Interview Questions & Answers for Data Enginners",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-20",
+  "url": "https://dev.to/oieduardorabelo/auto-cdc-deletes-stop-at-bronze-in-a-multi-hop-pipeline-anh",
+  "title": "AUTO CDC Deletes Stop at Bronze in a Multi-Hop Pipeline",
+  "source": "dev.to"
  }
 ]

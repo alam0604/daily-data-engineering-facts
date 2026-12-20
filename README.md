@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[Pyspark Interview Questions & Answers for Data Enginners](https://medium.com/@hachion.trainings/pyspark-interview-questions-answers-for-data-enginners-f7f9e388d7fd)** by Hachion Trainings · *Medium*
+**[AUTO CDC Deletes Stop at Bronze in a Multi-Hop Pipeline](https://dev.to/oieduardorabelo/auto-cdc-deletes-stop-at-bronze-in-a-multi-hop-pipeline-anh)** by Eduardo Rabelo · *dev.to*
 
-> 🚀 Working with Big Data? Your PySpark Knowledge Needs to Go Beyond Python! Continue reading on Medium »
+> Why deletes reach bronze but never reach silver when every hop runs in one Lakeflow Spark Declarative...
 
-**Quick fact (Spark Internals):** The DAG scheduler handles stages; the task scheduler sends tasks to executors. Data locality levels, best to worst: PROCESS_LOCAL, NODE_LOCAL, RACK_LOCAL, ANY.
+**Quick fact (Spark Internals):** Lineage is how Spark recovers lost partitions: it recomputes them from their parent RDDs. Very long lineage chains (iterative jobs) are cut with checkpoint().
 
-<sub>updated 2026-12-19</sub>
+<sub>updated 2026-12-20</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-19-072cd8.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-20-0b71de.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
