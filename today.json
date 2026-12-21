@@ -1,11 +1,11 @@
 {
- "date": "2026-12-20",
- "kind": "Read of the day",
- "source": "dev.to",
- "title": "AUTO CDC Deletes Stop at Bronze in a Multi-Hop Pipeline",
- "url": "https://dev.to/oieduardorabelo/auto-cdc-deletes-stop-at-bronze-in-a-multi-hop-pipeline-anh",
- "author": "Eduardo Rabelo",
- "brief": "Why deletes reach bronze but never reach silver when every hop runs in one Lakeflow Spark Declarative...",
- "fact_topic": "Spark Internals",
- "fact": "Lineage is how Spark recovers lost partitions: it recomputes them from their parent RDDs. Very long lineage chains (iterative jobs) are cut with checkpoint()."
+ "date": "2026-12-21",
+ "kind": "Interview question of the day",
+ "source": "Medium",
+ "title": "PySpark Interview Preparation Guide: From Architecture to Performance Tuning",
+ "url": "https://medium.com/@praveen11.narayanan/pyspark-interview-preparation-guide-from-architecture-to-performance-tuning-6ab4d2fd4f25",
+ "author": "Praveen Narayanan",
+ "brief": "Introduction Continue reading on Medium »",
+ "fact_topic": "PySpark Performance",
+ "fact": "repartition(n) does a full shuffle and can increase or decrease partitions. coalesce(n) only merges partitions without a full shuffle, so it is the cheap way to reduce them before a write."
 }

@@ -232,5 +232,11 @@
   "url": "https://dev.to/oieduardorabelo/auto-cdc-deletes-stop-at-bronze-in-a-multi-hop-pipeline-anh",
   "title": "AUTO CDC Deletes Stop at Bronze in a Multi-Hop Pipeline",
   "source": "dev.to"
+ },
+ {
+  "date": "2026-12-21",
+  "url": "https://medium.com/@praveen11.narayanan/pyspark-interview-preparation-guide-from-architecture-to-performance-tuning-6ab4d2fd4f25",
+  "title": "PySpark Interview Preparation Guide: From Architecture to Performance Tuning",
+  "source": "Medium"
  }
 ]

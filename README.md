@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[AUTO CDC Deletes Stop at Bronze in a Multi-Hop Pipeline](https://dev.to/oieduardorabelo/auto-cdc-deletes-stop-at-bronze-in-a-multi-hop-pipeline-anh)** by Eduardo Rabelo · *dev.to*
+**[PySpark Interview Preparation Guide: From Architecture to Performance Tuning](https://medium.com/@praveen11.narayanan/pyspark-interview-preparation-guide-from-architecture-to-performance-tuning-6ab4d2fd4f25)** by Praveen Narayanan · *Medium*
 
-> Why deletes reach bronze but never reach silver when every hop runs in one Lakeflow Spark Declarative...
+> Introduction Continue reading on Medium »
 
-**Quick fact (Spark Internals):** Lineage is how Spark recovers lost partitions: it recomputes them from their parent RDDs. Very long lineage chains (iterative jobs) are cut with checkpoint().
+**Quick fact (PySpark Performance):** repartition(n) does a full shuffle and can increase or decrease partitions. coalesce(n) only merges partitions without a full shuffle, so it is the cheap way to reduce them before a write.
 
-<sub>updated 2026-12-20</sub>
+<sub>updated 2026-12-21</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-20-0b71de.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-21-1d3493.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
