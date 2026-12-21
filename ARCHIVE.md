@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **38** across **33** days.
+Every daily pick so far: **39** across **34** days.
 
 
 ## 2026-12
 
+- [2026-12-21](archive/2026/12/2026-12-21.md): PySpark Interview Preparation Guide: From Architecture to Performance Tuning
 - [2026-12-20](archive/2026/12/2026-12-20.md): AUTO CDC Deletes Stop at Bronze in a Multi-Hop Pipeline
 - [2026-12-19](archive/2026/12/2026-12-19.md): Pyspark Interview Questions & Answers for Data Enginners
 - [2026-12-18](archive/2026/12/2026-12-18.md): Your Direct Lake report didn't get slow. It stopped being Direct Lake.
