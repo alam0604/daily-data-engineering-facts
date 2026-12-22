@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[PySpark Interview Preparation Guide: From Architecture to Performance Tuning](https://medium.com/@praveen11.narayanan/pyspark-interview-preparation-guide-from-architecture-to-performance-tuning-6ab4d2fd4f25)** by Praveen Narayanan · *Medium*
+**[Broadcast Join and Skew Join in PySpark](https://dev.to/sahilta84047110/broadcast-join-and-skew-join-in-pyspark-296k)** by Sahil Taneja · *dev.to*
 
-> Introduction Continue reading on Medium »
+> A broadcast join sends a small DataFrame to every executor, so the large one is joined without a...
 
-**Quick fact (PySpark Performance):** repartition(n) does a full shuffle and can increase or decrease partitions. coalesce(n) only merges partitions without a full shuffle, so it is the cheap way to reduce them before a write.
+**Quick fact (PySpark Performance):** Python UDFs serialize every row between the JVM and the Python worker. Prefer built-in functions; if you need Python, pandas_udf uses Arrow to move data in vectorised batches.
 
-<sub>updated 2026-12-21</sub>
+<sub>updated 2026-12-22</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-21-1d3493.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-22-4e954d.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

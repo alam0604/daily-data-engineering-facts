@@ -2,12 +2,12 @@
   <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#f5f0ff"/><stop offset="1" stop-color="#e6d9fc"/></linearGradient></defs>
   <rect x="0.5" y="0.5" width="999" height="202" rx="14" fill="url(#g)" stroke="#c4b0f5"/>
-  <text x="32" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#8b5cf6" letter-spacing="1.5">✧ INTERVIEW QUESTION OF THE DAY · MEDIUM</text>
-  <text x="968" y="34" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#9b84c9">21 Dec 2026</text>
-  <text x="32" y="68" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#3b1a6b">PySpark Interview Preparation Guide: From Architecture to Performance Tuning</text>
-  <text x="32" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8a6bbf">by Praveen Narayanan</text>
+  <text x="32" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#8b5cf6" letter-spacing="1.5">✧ READ OF THE DAY · DEV.TO</text>
+  <text x="968" y="34" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#9b84c9">22 Dec 2026</text>
+  <text x="32" y="68" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#3b1a6b">Broadcast Join and Skew Join in PySpark</text>
+  <text x="32" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8a6bbf">by Sahil Taneja</text>
   <line x1="32" y1="109" x2="968" y2="109" stroke="#b9a2ee"/>
   <text x="32" y="133" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8b5cf6" letter-spacing="1.5">QUICK FACT · PYSPARK PERFORMANCE</text>
-  <text x="32" y="155" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#4c2a85">repartition(n) does a full shuffle and can increase or decrease partitions. coalesce(n) only merges partitions without a full shuffle, so it</text>
-  <text x="32" y="175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#4c2a85">is the cheap way to reduce them before a write.</text>
+  <text x="32" y="155" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#4c2a85">Python UDFs serialize every row between the JVM and the Python worker. Prefer built-in functions; if you need Python, pandas_udf uses Arrow</text>
+  <text x="32" y="175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#4c2a85">to move data in vectorised batches.</text>
 </svg>
