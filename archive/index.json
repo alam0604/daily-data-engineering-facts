@@ -423,5 +423,16 @@
   "brief": "Introduction Continue reading on Medium »",
   "fact_topic": "PySpark Performance",
   "fact": "repartition(n) does a full shuffle and can increase or decrease partitions. coalesce(n) only merges partitions without a full shuffle, so it is the cheap way to reduce them before a write."
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "Read of the day",
+  "source": "dev.to",
+  "title": "Broadcast Join and Skew Join in PySpark",
+  "url": "https://dev.to/sahilta84047110/broadcast-join-and-skew-join-in-pyspark-296k",
+  "author": "Sahil Taneja",
+  "brief": "A broadcast join sends a small DataFrame to every executor, so the large one is joined without a...",
+  "fact_topic": "PySpark Performance",
+  "fact": "Python UDFs serialize every row between the JVM and the Python worker. Prefer built-in functions; if you need Python, pandas_udf uses Arrow to move data in vectorised batches."
  }
 ]

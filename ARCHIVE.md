@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **39** across **34** days.
+Every daily pick so far: **40** across **35** days.
 
 
 ## 2026-12
 
+- [2026-12-22](archive/2026/12/2026-12-22.md): Broadcast Join and Skew Join in PySpark
 - [2026-12-21](archive/2026/12/2026-12-21.md): PySpark Interview Preparation Guide: From Architecture to Performance Tuning
 - [2026-12-20](archive/2026/12/2026-12-20.md): AUTO CDC Deletes Stop at Bronze in a Multi-Hop Pipeline
 - [2026-12-19](archive/2026/12/2026-12-19.md): Pyspark Interview Questions & Answers for Data Enginners
