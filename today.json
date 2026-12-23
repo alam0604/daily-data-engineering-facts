@@ -1,11 +1,11 @@
 {
- "date": "2026-12-22",
- "kind": "Read of the day",
- "source": "dev.to",
- "title": "Broadcast Join and Skew Join in PySpark",
- "url": "https://dev.to/sahilta84047110/broadcast-join-and-skew-join-in-pyspark-296k",
- "author": "Sahil Taneja",
- "brief": "A broadcast join sends a small DataFrame to every executor, so the large one is joined without a...",
+ "date": "2026-12-23",
+ "kind": "Interview question of the day",
+ "source": "Medium",
+ "title": "Azure Data Engineer Scenario Interview Question : Your ADF Pipeline Just Failed at 3 AM — And You…",
+ "url": "https://medium.com/@sriwworldofcoding/azure-data-engineer-scenario-interview-question-your-adf-pipeline-just-failed-at-3-am-and-you-654fd3e433ba",
+ "author": "Sriw World of Coding",
+ "brief": "Here’s How Log Analytics + KQL Fixes That Forever Continue reading on Medium »",
  "fact_topic": "PySpark Performance",
- "fact": "Python UDFs serialize every row between the JVM and the Python worker. Prefer built-in functions; if you need Python, pandas_udf uses Arrow to move data in vectorised batches."
+ "fact": "cache() on a DataFrame is persist(StorageLevel.MEMORY_AND_DISK). It is lazy too: the data is only cached when the first action runs. Call unpersist() when you are done."
 }

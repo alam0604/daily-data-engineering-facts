@@ -244,5 +244,11 @@
   "url": "https://dev.to/sahilta84047110/broadcast-join-and-skew-join-in-pyspark-296k",
   "title": "Broadcast Join and Skew Join in PySpark",
   "source": "dev.to"
+ },
+ {
+  "date": "2026-12-23",
+  "url": "https://medium.com/@sriwworldofcoding/azure-data-engineer-scenario-interview-question-your-adf-pipeline-just-failed-at-3-am-and-you-654fd3e433ba",
+  "title": "Azure Data Engineer Scenario Interview Question : Your ADF Pipeline Just Failed at 3 AM — And You…",
+  "source": "Medium"
  }
 ]

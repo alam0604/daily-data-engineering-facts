@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[Broadcast Join and Skew Join in PySpark](https://dev.to/sahilta84047110/broadcast-join-and-skew-join-in-pyspark-296k)** by Sahil Taneja · *dev.to*
+**[Azure Data Engineer Scenario Interview Question : Your ADF Pipeline Just Failed at 3 AM — And You…](https://medium.com/@sriwworldofcoding/azure-data-engineer-scenario-interview-question-your-adf-pipeline-just-failed-at-3-am-and-you-654fd3e433ba)** by Sriw World of Coding · *Medium*
 
-> A broadcast join sends a small DataFrame to every executor, so the large one is joined without a...
+> Here’s How Log Analytics + KQL Fixes That Forever Continue reading on Medium »
 
-**Quick fact (PySpark Performance):** Python UDFs serialize every row between the JVM and the Python worker. Prefer built-in functions; if you need Python, pandas_udf uses Arrow to move data in vectorised batches.
+**Quick fact (PySpark Performance):** cache() on a DataFrame is persist(StorageLevel.MEMORY_AND_DISK). It is lazy too: the data is only cached when the first action runs. Call unpersist() when you are done.
 
-<sub>updated 2026-12-22</sub>
+<sub>updated 2026-12-23</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-22-4e954d.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-23-c4fec1.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
