@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[Azure Data Engineer Scenario Interview Question : Your ADF Pipeline Just Failed at 3 AM — And You…](https://medium.com/@sriwworldofcoding/azure-data-engineer-scenario-interview-question-your-adf-pipeline-just-failed-at-3-am-and-you-654fd3e433ba)** by Sriw World of Coding · *Medium*
+**[AWS Glue 6.1 Benchmarking: Spark 4.1.3, Graviton Workers, and ETL Cost Optimization](https://dev.to/omayrashraf/aws-glue-61-benchmarking-spark-413-graviton-workers-and-etl-cost-optimization-5gp4)** by Muhammad Umair Ashraf · *dev.to*
 
-> Here’s How Log Analytics + KQL Fixes That Forever Continue reading on Medium »
+> A practical guide to benchmarking AWS Glue 6.1, comparing Spark ETL performance, evaluating Graviton workers, and optimizing cloud data pipeline costs.
 
-**Quick fact (PySpark Performance):** cache() on a DataFrame is persist(StorageLevel.MEMORY_AND_DISK). It is lazy too: the data is only cached when the first action runs. Call unpersist() when you are done.
+**Quick fact (PySpark Performance):** Data skew fix: salting. Add a random suffix to the hot key on the big side, explode the small side across the same suffixes, join, then aggregate back.
 
-<sub>updated 2026-12-23</sub>
+<sub>updated 2026-12-24</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-23-c4fec1.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-24-da8d13.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

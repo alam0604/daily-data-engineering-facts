@@ -250,5 +250,11 @@
   "url": "https://medium.com/@sriwworldofcoding/azure-data-engineer-scenario-interview-question-your-adf-pipeline-just-failed-at-3-am-and-you-654fd3e433ba",
   "title": "Azure Data Engineer Scenario Interview Question : Your ADF Pipeline Just Failed at 3 AM — And You…",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-24",
+  "url": "https://dev.to/omayrashraf/aws-glue-61-benchmarking-spark-413-graviton-workers-and-etl-cost-optimization-5gp4",
+  "title": "AWS Glue 6.1 Benchmarking: Spark 4.1.3, Graviton Workers, and ETL Cost Optimization",
+  "source": "dev.to"
  }
 ]

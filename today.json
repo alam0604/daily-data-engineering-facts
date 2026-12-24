@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
- "kind": "Interview question of the day",
- "source": "Medium",
- "title": "Azure Data Engineer Scenario Interview Question : Your ADF Pipeline Just Failed at 3 AM — And You…",
- "url": "https://medium.com/@sriwworldofcoding/azure-data-engineer-scenario-interview-question-your-adf-pipeline-just-failed-at-3-am-and-you-654fd3e433ba",
- "author": "Sriw World of Coding",
- "brief": "Here’s How Log Analytics + KQL Fixes That Forever Continue reading on Medium »",
+ "date": "2026-12-24",
+ "kind": "Read of the day",
+ "source": "dev.to",
+ "title": "AWS Glue 6.1 Benchmarking: Spark 4.1.3, Graviton Workers, and ETL Cost Optimization",
+ "url": "https://dev.to/omayrashraf/aws-glue-61-benchmarking-spark-413-graviton-workers-and-etl-cost-optimization-5gp4",
+ "author": "Muhammad Umair Ashraf",
+ "brief": "A practical guide to benchmarking AWS Glue 6.1, comparing Spark ETL performance, evaluating Graviton workers, and optimizing cloud data pipeline costs.",
  "fact_topic": "PySpark Performance",
- "fact": "cache() on a DataFrame is persist(StorageLevel.MEMORY_AND_DISK). It is lazy too: the data is only cached when the first action runs. Call unpersist() when you are done."
+ "fact": "Data skew fix: salting. Add a random suffix to the hot key on the big side, explode the small side across the same suffixes, join, then aggregate back."
 }
