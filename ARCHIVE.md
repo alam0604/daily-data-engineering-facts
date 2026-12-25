@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **42** across **37** days.
+Every daily pick so far: **43** across **38** days.
 
 
 ## 2026-12
 
+- [2026-12-25](archive/2026/12/2026-12-25.md): PySpark in Production: Catalyst, AQE, Skewed Joins & Window Functions (With Code)
 - [2026-12-24](archive/2026/12/2026-12-24.md): AWS Glue 6.1 Benchmarking: Spark 4.1.3, Graviton Workers, and ETL Cost Optimization
 - [2026-12-23](archive/2026/12/2026-12-23.md): Azure Data Engineer Scenario Interview Question : Your ADF Pipeline Just Failed at 3 AM — And You…
 - [2026-12-22](archive/2026/12/2026-12-22.md): Broadcast Join and Skew Join in PySpark

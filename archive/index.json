@@ -456,5 +456,16 @@
   "brief": "A practical guide to benchmarking AWS Glue 6.1, comparing Spark ETL performance, evaluating Graviton workers, and optimizing cloud data pipeline costs.",
   "fact_topic": "PySpark Performance",
   "fact": "Data skew fix: salting. Add a random suffix to the hot key on the big side, explode the small side across the same suffixes, join, then aggregate back."
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "Read of the day",
+  "source": "dev.to",
+  "title": "PySpark in Production: Catalyst, AQE, Skewed Joins & Window Functions (With Code)",
+  "url": "https://dev.to/sudhanshudatadev/pyspark-in-production-catalyst-aqe-skewed-joins-window-functions-with-code-3pp1",
+  "author": "Sudhanshu Jena",
+  "brief": "Writing PySpark that passes a small unit test is easy. Writing PySpark that doesn't OOM or stall on a...",
+  "fact_topic": "PySpark Performance",
+  "fact": "collect() pulls the whole DataFrame to the driver and is a classic OOM. Use take(n), show(), or write the result out instead."
  }
 ]
