@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[AWS Glue 6.1 Benchmarking: Spark 4.1.3, Graviton Workers, and ETL Cost Optimization](https://dev.to/omayrashraf/aws-glue-61-benchmarking-spark-413-graviton-workers-and-etl-cost-optimization-5gp4)** by Muhammad Umair Ashraf · *dev.to*
+**[PySpark in Production: Catalyst, AQE, Skewed Joins & Window Functions (With Code)](https://dev.to/sudhanshudatadev/pyspark-in-production-catalyst-aqe-skewed-joins-window-functions-with-code-3pp1)** by Sudhanshu Jena · *dev.to*
 
-> A practical guide to benchmarking AWS Glue 6.1, comparing Spark ETL performance, evaluating Graviton workers, and optimizing cloud data pipeline costs.
+> Writing PySpark that passes a small unit test is easy. Writing PySpark that doesn't OOM or stall on a...
 
-**Quick fact (PySpark Performance):** Data skew fix: salting. Add a random suffix to the hot key on the big side, explode the small side across the same suffixes, join, then aggregate back.
+**Quick fact (PySpark Performance):** collect() pulls the whole DataFrame to the driver and is a classic OOM. Use take(n), show(), or write the result out instead.
 
-<sub>updated 2026-12-24</sub>
+<sub>updated 2026-12-25</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-24-da8d13.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-25-492c31.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
