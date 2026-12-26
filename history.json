@@ -262,5 +262,11 @@
   "url": "https://dev.to/sudhanshudatadev/pyspark-in-production-catalyst-aqe-skewed-joins-window-functions-with-code-3pp1",
   "title": "PySpark in Production: Catalyst, AQE, Skewed Joins & Window Functions (With Code)",
   "source": "dev.to"
+ },
+ {
+  "date": "2026-12-26",
+  "url": "https://isaactonyloi-it.medium.com/fixing-a-slow-delta-table-in-microsoft-fabric-with-optimize-z-order-and-v-order-346fe21386c3",
+  "title": "Fixing a Slow Delta Table in Microsoft Fabric with OPTIMIZE, Z-Order and V-Order",
+  "source": "Medium"
  }
 ]

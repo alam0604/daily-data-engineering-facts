@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[PySpark in Production: Catalyst, AQE, Skewed Joins & Window Functions (With Code)](https://dev.to/sudhanshudatadev/pyspark-in-production-catalyst-aqe-skewed-joins-window-functions-with-code-3pp1)** by Sudhanshu Jena · *dev.to*
+**[Fixing a Slow Delta Table in Microsoft Fabric with OPTIMIZE, Z-Order and V-Order](https://isaactonyloi-it.medium.com/fixing-a-slow-delta-table-in-microsoft-fabric-with-optimize-z-order-and-v-order-346fe21386c3)** by Isaac Tonyloi · *Medium*
 
-> Writing PySpark that passes a small unit test is easy. Writing PySpark that doesn't OOM or stall on a...
+> I asked a sales table in Microsoft Fabric for the orders of one customer, and it took 4.2 seconds. That may not sound slow, but the table… Continue reading on Medium »
 
-**Quick fact (PySpark Performance):** collect() pulls the whole DataFrame to the driver and is a classic OOM. Use take(n), show(), or write the result out instead.
+**Quick fact (PySpark Performance):** Avoid count() just to check emptiness. df.isEmpty() (Spark 3.3+) or len(df.take(1)) == 0 stops after the first row.
 
-<sub>updated 2026-12-25</sub>
+<sub>updated 2026-12-26</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-25-492c31.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-26-d37ecf.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
