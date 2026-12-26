@@ -467,5 +467,16 @@
   "brief": "Writing PySpark that passes a small unit test is easy. Writing PySpark that doesn't OOM or stall on a...",
   "fact_topic": "PySpark Performance",
   "fact": "collect() pulls the whole DataFrame to the driver and is a classic OOM. Use take(n), show(), or write the result out instead."
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "Read of the day",
+  "source": "Medium",
+  "title": "Fixing a Slow Delta Table in Microsoft Fabric with OPTIMIZE, Z-Order and V-Order",
+  "url": "https://isaactonyloi-it.medium.com/fixing-a-slow-delta-table-in-microsoft-fabric-with-optimize-z-order-and-v-order-346fe21386c3",
+  "author": "Isaac Tonyloi",
+  "brief": "I asked a sales table in Microsoft Fabric for the orders of one customer, and it took 4.2 seconds. That may not sound slow, but the table… Continue reading on Medium »",
+  "fact_topic": "PySpark Performance",
+  "fact": "Avoid count() just to check emptiness. df.isEmpty() (Spark 3.3+) or len(df.take(1)) == 0 stops after the first row."
  }
 ]
