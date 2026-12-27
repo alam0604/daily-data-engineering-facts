@@ -478,5 +478,16 @@
   "brief": "I asked a sales table in Microsoft Fabric for the orders of one customer, and it took 4.2 seconds. That may not sound slow, but the table… Continue reading on Medium »",
   "fact_topic": "PySpark Performance",
   "fact": "Avoid count() just to check emptiness. df.isEmpty() (Spark 3.3+) or len(df.take(1)) == 0 stops after the first row."
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "Interview question of the day",
+  "source": "Medium",
+  "title": "Data Warehouse vs Data Lakehouse: The Difference Every Data Interview Wants You to Know",
+  "url": "https://medium.com/@sriwworldofcoding/data-warehouse-vs-data-lakehouse-the-difference-every-data-interview-wants-you-to-know-ab61977c1eb5",
+  "author": "Sriw World of Coding",
+  "brief": "“We already have a data warehouse. Why do we need a data lakehouse?” 🤔 Continue reading on Medium »",
+  "fact_topic": "PySpark Performance",
+  "fact": "Read only what you need: select columns early so Parquet/Delta column pruning kicks in, and filter early so predicate pushdown skips row groups and files."
  }
 ]
