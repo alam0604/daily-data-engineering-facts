@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[Fixing a Slow Delta Table in Microsoft Fabric with OPTIMIZE, Z-Order and V-Order](https://isaactonyloi-it.medium.com/fixing-a-slow-delta-table-in-microsoft-fabric-with-optimize-z-order-and-v-order-346fe21386c3)** by Isaac Tonyloi · *Medium*
+**[Data Warehouse vs Data Lakehouse: The Difference Every Data Interview Wants You to Know](https://medium.com/@sriwworldofcoding/data-warehouse-vs-data-lakehouse-the-difference-every-data-interview-wants-you-to-know-ab61977c1eb5)** by Sriw World of Coding · *Medium*
 
-> I asked a sales table in Microsoft Fabric for the orders of one customer, and it took 4.2 seconds. That may not sound slow, but the table… Continue reading on Medium »
+> “We already have a data warehouse. Why do we need a data lakehouse?” 🤔 Continue reading on Medium »
 
-**Quick fact (PySpark Performance):** Avoid count() just to check emptiness. df.isEmpty() (Spark 3.3+) or len(df.take(1)) == 0 stops after the first row.
+**Quick fact (PySpark Performance):** Read only what you need: select columns early so Parquet/Delta column pruning kicks in, and filter early so predicate pushdown skips row groups and files.
 
-<sub>updated 2026-12-26</sub>
+<sub>updated 2026-12-27</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-26-d37ecf.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-27-5c4ec4.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

@@ -268,5 +268,11 @@
   "url": "https://isaactonyloi-it.medium.com/fixing-a-slow-delta-table-in-microsoft-fabric-with-optimize-z-order-and-v-order-346fe21386c3",
   "title": "Fixing a Slow Delta Table in Microsoft Fabric with OPTIMIZE, Z-Order and V-Order",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-27",
+  "url": "https://medium.com/@sriwworldofcoding/data-warehouse-vs-data-lakehouse-the-difference-every-data-interview-wants-you-to-know-ab61977c1eb5",
+  "title": "Data Warehouse vs Data Lakehouse: The Difference Every Data Interview Wants You to Know",
+  "source": "Medium"
  }
 ]
