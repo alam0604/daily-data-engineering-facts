@@ -489,5 +489,16 @@
   "brief": "“We already have a data warehouse. Why do we need a data lakehouse?” 🤔 Continue reading on Medium »",
   "fact_topic": "PySpark Performance",
   "fact": "Read only what you need: select columns early so Parquet/Delta column pruning kicks in, and filter early so predicate pushdown skips row groups and files."
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "Read of the day",
+  "source": "Medium",
+  "title": "End-to-End PostgreSQL CDC on Databricks with Lakeflow Connect, Bundles, and the Medallion…",
+  "url": "https://aagarwal-jobs.medium.com/end-to-end-postgresql-cdc-on-databricks-with-lakeflow-connect-bundles-and-the-medallion-851e2dc074e3",
+  "author": "Ashok Agarwal",
+  "brief": "Polling OLTP databases with batch exports creates stale marts, heavy source locks, and brittle MERGE scripts. If your operational store… Continue reading on Medium »",
+  "fact_topic": "PySpark Performance",
+  "fact": "Each withColumn() call adds a projection to the plan. Adding dozens in a loop bloats the plan and slows analysis; use a single select() or withColumns() (Spark 3.3+)."
  }
 ]

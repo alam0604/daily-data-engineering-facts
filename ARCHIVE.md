@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **45** across **40** days.
+Every daily pick so far: **46** across **41** days.
 
 
 ## 2026-12
 
+- [2026-12-28](archive/2026/12/2026-12-28.md): End-to-End PostgreSQL CDC on Databricks with Lakeflow Connect, Bundles, and the Medallion…
 - [2026-12-27](archive/2026/12/2026-12-27.md): Data Warehouse vs Data Lakehouse: The Difference Every Data Interview Wants You to Know
 - [2026-12-26](archive/2026/12/2026-12-26.md): Fixing a Slow Delta Table in Microsoft Fabric with OPTIMIZE, Z-Order and V-Order
 - [2026-12-25](archive/2026/12/2026-12-25.md): PySpark in Production: Catalyst, AQE, Skewed Joins & Window Functions (With Code)
