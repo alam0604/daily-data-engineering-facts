@@ -1,11 +1,11 @@
 {
- "date": "2026-12-27",
- "kind": "Interview question of the day",
+ "date": "2026-12-28",
+ "kind": "Read of the day",
  "source": "Medium",
- "title": "Data Warehouse vs Data Lakehouse: The Difference Every Data Interview Wants You to Know",
- "url": "https://medium.com/@sriwworldofcoding/data-warehouse-vs-data-lakehouse-the-difference-every-data-interview-wants-you-to-know-ab61977c1eb5",
- "author": "Sriw World of Coding",
- "brief": "“We already have a data warehouse. Why do we need a data lakehouse?” 🤔 Continue reading on Medium »",
+ "title": "End-to-End PostgreSQL CDC on Databricks with Lakeflow Connect, Bundles, and the Medallion…",
+ "url": "https://aagarwal-jobs.medium.com/end-to-end-postgresql-cdc-on-databricks-with-lakeflow-connect-bundles-and-the-medallion-851e2dc074e3",
+ "author": "Ashok Agarwal",
+ "brief": "Polling OLTP databases with batch exports creates stale marts, heavy source locks, and brittle MERGE scripts. If your operational store… Continue reading on Medium »",
  "fact_topic": "PySpark Performance",
- "fact": "Read only what you need: select columns early so Parquet/Delta column pruning kicks in, and filter early so predicate pushdown skips row groups and files."
+ "fact": "Each withColumn() call adds a projection to the plan. Adding dozens in a loop bloats the plan and slows analysis; use a single select() or withColumns() (Spark 3.3+)."
 }

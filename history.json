@@ -274,5 +274,11 @@
   "url": "https://medium.com/@sriwworldofcoding/data-warehouse-vs-data-lakehouse-the-difference-every-data-interview-wants-you-to-know-ab61977c1eb5",
   "title": "Data Warehouse vs Data Lakehouse: The Difference Every Data Interview Wants You to Know",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://aagarwal-jobs.medium.com/end-to-end-postgresql-cdc-on-databricks-with-lakeflow-connect-bundles-and-the-medallion-851e2dc074e3",
+  "title": "End-to-End PostgreSQL CDC on Databricks with Lakeflow Connect, Bundles, and the Medallion…",
+  "source": "Medium"
  }
 ]

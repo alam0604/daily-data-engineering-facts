@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[Data Warehouse vs Data Lakehouse: The Difference Every Data Interview Wants You to Know](https://medium.com/@sriwworldofcoding/data-warehouse-vs-data-lakehouse-the-difference-every-data-interview-wants-you-to-know-ab61977c1eb5)** by Sriw World of Coding · *Medium*
+**[End-to-End PostgreSQL CDC on Databricks with Lakeflow Connect, Bundles, and the Medallion…](https://aagarwal-jobs.medium.com/end-to-end-postgresql-cdc-on-databricks-with-lakeflow-connect-bundles-and-the-medallion-851e2dc074e3)** by Ashok Agarwal · *Medium*
 
-> “We already have a data warehouse. Why do we need a data lakehouse?” 🤔 Continue reading on Medium »
+> Polling OLTP databases with batch exports creates stale marts, heavy source locks, and brittle MERGE scripts. If your operational store… Continue reading on Medium »
 
-**Quick fact (PySpark Performance):** Read only what you need: select columns early so Parquet/Delta column pruning kicks in, and filter early so predicate pushdown skips row groups and files.
+**Quick fact (PySpark Performance):** Each withColumn() call adds a projection to the plan. Adding dozens in a loop bloats the plan and slows analysis; use a single select() or withColumns() (Spark 3.3+).
 
-<sub>updated 2026-12-27</sub>
+<sub>updated 2026-12-28</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-27-5c4ec4.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-28-6aff12.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
