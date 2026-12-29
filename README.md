@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Read of the day
+### ✧ Interview question of the day
 
-**[End-to-End PostgreSQL CDC on Databricks with Lakeflow Connect, Bundles, and the Medallion…](https://aagarwal-jobs.medium.com/end-to-end-postgresql-cdc-on-databricks-with-lakeflow-connect-bundles-and-the-medallion-851e2dc074e3)** by Ashok Agarwal · *Medium*
+**[20 Spark Structured Streaming Interview Questions for Production Data Engineers — Part 7](https://medium.com/@geekycodes/20-spark-structured-streaming-interview-questions-for-production-data-engineers-part-7-387579a4d122)** by Ved Prakash · *Medium*
 
-> Polling OLTP databases with batch exports creates stale marts, heavy source locks, and brittle MERGE scripts. If your operational store… Continue reading on Medium »
+> Most candidates can answer: “What is Structured Streaming?” Continue reading on Medium »
 
-**Quick fact (PySpark Performance):** Each withColumn() call adds a projection to the plan. Adding dozens in a loop bloats the plan and slows analysis; use a single select() or withColumns() (Spark 3.3+).
+**Quick fact (PySpark Performance):** broadcast() is a hint: F.broadcast(small_df) forces a broadcast join even if the table is above autoBroadcastJoinThreshold. Keep it well within driver and executor memory.
 
-<sub>updated 2026-12-28</sub>
+<sub>updated 2026-12-29</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-28-6aff12.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-29-8719f5.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

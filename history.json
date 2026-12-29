@@ -280,5 +280,11 @@
   "url": "https://aagarwal-jobs.medium.com/end-to-end-postgresql-cdc-on-databricks-with-lakeflow-connect-bundles-and-the-medallion-851e2dc074e3",
   "title": "End-to-End PostgreSQL CDC on Databricks with Lakeflow Connect, Bundles, and the Medallion…",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-29",
+  "url": "https://medium.com/@geekycodes/20-spark-structured-streaming-interview-questions-for-production-data-engineers-part-7-387579a4d122",
+  "title": "20 Spark Structured Streaming Interview Questions for Production Data Engineers — Part 7",
+  "source": "Medium"
  }
 ]

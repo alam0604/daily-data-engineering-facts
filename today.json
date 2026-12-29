@@ -1,11 +1,11 @@
 {
- "date": "2026-12-28",
- "kind": "Read of the day",
+ "date": "2026-12-29",
+ "kind": "Interview question of the day",
  "source": "Medium",
- "title": "End-to-End PostgreSQL CDC on Databricks with Lakeflow Connect, Bundles, and the Medallion…",
- "url": "https://aagarwal-jobs.medium.com/end-to-end-postgresql-cdc-on-databricks-with-lakeflow-connect-bundles-and-the-medallion-851e2dc074e3",
- "author": "Ashok Agarwal",
- "brief": "Polling OLTP databases with batch exports creates stale marts, heavy source locks, and brittle MERGE scripts. If your operational store… Continue reading on Medium »",
+ "title": "20 Spark Structured Streaming Interview Questions for Production Data Engineers — Part 7",
+ "url": "https://medium.com/@geekycodes/20-spark-structured-streaming-interview-questions-for-production-data-engineers-part-7-387579a4d122",
+ "author": "Ved Prakash",
+ "brief": "Most candidates can answer: “What is Structured Streaming?” Continue reading on Medium »",
  "fact_topic": "PySpark Performance",
- "fact": "Each withColumn() call adds a projection to the plan. Adding dozens in a loop bloats the plan and slows analysis; use a single select() or withColumns() (Spark 3.3+)."
+ "fact": "broadcast() is a hint: F.broadcast(small_df) forces a broadcast join even if the table is above autoBroadcastJoinThreshold. Keep it well within driver and executor memory."
 }
