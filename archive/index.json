@@ -511,5 +511,16 @@
   "brief": "Most candidates can answer: “What is Structured Streaming?” Continue reading on Medium »",
   "fact_topic": "PySpark Performance",
   "fact": "broadcast() is a hint: F.broadcast(small_df) forces a broadcast join even if the table is above autoBroadcastJoinThreshold. Keep it well within driver and executor memory."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "Read of the day",
+  "source": "Medium",
+  "title": "How to Build a Medallion Architecture on Databricks with Delta Lake",
+  "url": "https://medium.com/towards-data-engineering/how-to-build-a-medallion-architecture-on-databricks-with-delta-lake-1dc84a629db2",
+  "author": "Henry",
+  "brief": "Not a Medium member, no worry! You can read from here. Continue reading on Towards Data Engineering »",
+  "fact_topic": "PySpark Performance",
+  "fact": "Small-files problem: thousands of tiny files mean thousands of tasks and slow listing. Fix it with coalesce before writing, Delta OPTIMIZE, or optimized writes / auto compaction."
  }
 ]
