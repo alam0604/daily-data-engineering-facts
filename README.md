@@ -8,20 +8,20 @@ Updated automatically by GitHub Actions at 06:00 IST.
 ## Today's pick
 
 <!-- FACT:START -->
-### ✧ Interview question of the day
+### ✧ Read of the day
 
-**[20 Spark Structured Streaming Interview Questions for Production Data Engineers — Part 7](https://medium.com/@geekycodes/20-spark-structured-streaming-interview-questions-for-production-data-engineers-part-7-387579a4d122)** by Ved Prakash · *Medium*
+**[How to Build a Medallion Architecture on Databricks with Delta Lake](https://medium.com/towards-data-engineering/how-to-build-a-medallion-architecture-on-databricks-with-delta-lake-1dc84a629db2)** by Henry · *Medium*
 
-> Most candidates can answer: “What is Structured Streaming?” Continue reading on Medium »
+> Not a Medium member, no worry! You can read from here. Continue reading on Towards Data Engineering »
 
-**Quick fact (PySpark Performance):** broadcast() is a hint: F.broadcast(small_df) forces a broadcast join even if the table is above autoBroadcastJoinThreshold. Keep it well within driver and executor memory.
+**Quick fact (PySpark Performance):** Small-files problem: thousands of tiny files mean thousands of tasks and slow listing. Fix it with coalesce before writing, Delta OPTIMIZE, or optimized writes / auto compaction.
 
-<sub>updated 2026-12-29</sub>
+<sub>updated 2026-12-30</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-29-8719f5.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-30-d55bd5.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
