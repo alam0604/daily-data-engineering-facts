@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **48** across **43** days.
+Every daily pick so far: **49** across **44** days.
 
 
 ## 2026-12
 
+- [2026-12-31](archive/2026/12/2026-12-31.md): Liquid Clustering in Databricks on AWS: The Modern Alternative to Partitioning and Z-ORDER
 - [2026-12-30](archive/2026/12/2026-12-30.md): How to Build a Medallion Architecture on Databricks with Delta Lake
 - [2026-12-29](archive/2026/12/2026-12-29.md): 20 Spark Structured Streaming Interview Questions for Production Data Engineers — Part 7
 - [2026-12-28](archive/2026/12/2026-12-28.md): End-to-End PostgreSQL CDC on Databricks with Lakeflow Connect, Bundles, and the Medallion…

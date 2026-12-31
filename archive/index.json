@@ -522,5 +522,16 @@
   "brief": "Not a Medium member, no worry! You can read from here. Continue reading on Towards Data Engineering »",
   "fact_topic": "PySpark Performance",
   "fact": "Small-files problem: thousands of tiny files mean thousands of tasks and slow listing. Fix it with coalesce before writing, Delta OPTIMIZE, or optimized writes / auto compaction."
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "Read of the day",
+  "source": "dev.to",
+  "title": "Liquid Clustering in Databricks on AWS: The Modern Alternative to Partitioning and Z-ORDER",
+  "url": "https://dev.to/rahul_r15/liquid-clustering-in-databricks-on-aws-the-modern-alternative-to-partitioning-and-z-order-476o",
+  "author": "Rahul R",
+  "brief": "Understanding how Liquid Clustering organizes Delta Lake data stored in Amazon S3, reduces...",
+  "fact_topic": "PySpark Performance",
+  "fact": "df.explain('formatted') shows the physical plan. Look for Exchange (shuffle), BroadcastHashJoin vs SortMergeJoin, and PushedFilters on the scan node."
  }
 ]
