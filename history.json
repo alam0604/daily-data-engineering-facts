@@ -292,5 +292,11 @@
   "url": "https://medium.com/towards-data-engineering/how-to-build-a-medallion-architecture-on-databricks-with-delta-lake-1dc84a629db2",
   "title": "How to Build a Medallion Architecture on Databricks with Delta Lake",
   "source": "Medium"
+ },
+ {
+  "date": "2026-12-31",
+  "url": "https://dev.to/rahul_r15/liquid-clustering-in-databricks-on-aws-the-modern-alternative-to-partitioning-and-z-order-476o",
+  "title": "Liquid Clustering in Databricks on AWS: The Modern Alternative to Partitioning and Z-ORDER",
+  "source": "dev.to"
  }
 ]

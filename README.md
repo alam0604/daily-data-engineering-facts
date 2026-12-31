@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[How to Build a Medallion Architecture on Databricks with Delta Lake](https://medium.com/towards-data-engineering/how-to-build-a-medallion-architecture-on-databricks-with-delta-lake-1dc84a629db2)** by Henry · *Medium*
+**[Liquid Clustering in Databricks on AWS: The Modern Alternative to Partitioning and Z-ORDER](https://dev.to/rahul_r15/liquid-clustering-in-databricks-on-aws-the-modern-alternative-to-partitioning-and-z-order-476o)** by Rahul R · *dev.to*
 
-> Not a Medium member, no worry! You can read from here. Continue reading on Towards Data Engineering »
+> Understanding how Liquid Clustering organizes Delta Lake data stored in Amazon S3, reduces...
 
-**Quick fact (PySpark Performance):** Small-files problem: thousands of tiny files mean thousands of tasks and slow listing. Fix it with coalesce before writing, Delta OPTIMIZE, or optimized writes / auto compaction.
+**Quick fact (PySpark Performance):** df.explain('formatted') shows the physical plan. Look for Exchange (shuffle), BroadcastHashJoin vs SortMergeJoin, and PushedFilters on the scan node.
 
-<sub>updated 2026-12-30</sub>
+<sub>updated 2026-12-31</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-30-d55bd5.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2026-12-31-2194f3.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
