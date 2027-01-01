@@ -1,7 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **49** across **44** days.
+Every daily pick so far: **50** across **45** days.
 
+
+## 2027-01
+
+- [2027-01-01](archive/2027/01/2027-01-01.md): Como aprendi Apache Spark — Parte 18: Performance Tuning avançado
 
 ## 2026-12
 
