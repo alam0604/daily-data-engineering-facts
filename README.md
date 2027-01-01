@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[Liquid Clustering in Databricks on AWS: The Modern Alternative to Partitioning and Z-ORDER](https://dev.to/rahul_r15/liquid-clustering-in-databricks-on-aws-the-modern-alternative-to-partitioning-and-z-order-476o)** by Rahul R · *dev.to*
+**[Como aprendi Apache Spark — Parte 18: Performance Tuning avançado](https://dev.to/renanpyd/como-aprendi-apache-spark-parte-18-performance-tuning-avancado-20gd)** by renanpyd · *dev.to*
 
-> Understanding how Liquid Clustering organizes Delta Lake data stored in Amazon S3, reduces...
+> Como aprendi Apache Spark — Parte 18: Performance Tuning avançado com Catalyst, AQE e Spark...
 
-**Quick fact (PySpark Performance):** df.explain('formatted') shows the physical plan. Look for Exchange (shuffle), BroadcastHashJoin vs SortMergeJoin, and PushedFilters on the scan node.
+**Quick fact (Interview Q):** Q: What's the difference between groupByKey and reduceByKey? A: reduceByKey combines values on each partition before the shuffle (map-side combine), so far less data moves across the network.
 
-<sub>updated 2026-12-31</sub>
+<sub>updated 2027-01-01</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2026-12-31-2194f3.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2027-01-01-002ebc.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 
