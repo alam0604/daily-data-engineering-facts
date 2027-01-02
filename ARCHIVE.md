@@ -1,10 +1,11 @@
 # ✧ Archive
 
-Every daily pick so far: **50** across **45** days.
+Every daily pick so far: **51** across **46** days.
 
 
 ## 2027-01
 
+- [2027-01-02](archive/2027/01/2027-01-02.md): Read a Spark Join Plan Before Adding a Broadcast Hint
 - [2027-01-01](archive/2027/01/2027-01-01.md): Como aprendi Apache Spark — Parte 18: Performance Tuning avançado
 
 ## 2026-12
