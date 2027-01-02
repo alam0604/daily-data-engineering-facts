@@ -10,18 +10,18 @@ Updated automatically by GitHub Actions at 06:00 IST.
 <!-- FACT:START -->
 ### ✧ Read of the day
 
-**[Como aprendi Apache Spark — Parte 18: Performance Tuning avançado](https://dev.to/renanpyd/como-aprendi-apache-spark-parte-18-performance-tuning-avancado-20gd)** by renanpyd · *dev.to*
+**[Read a Spark Join Plan Before Adding a Broadcast Hint](https://vishaltaneja100.medium.com/read-a-spark-join-plan-before-adding-a-broadcast-hint-d5fde7a646ce)** by PySpark.in · *Medium*
 
-> Como aprendi Apache Spark — Parte 18: Performance Tuning avançado com Catalyst, AQE e Spark...
+> Orders are (101, 1), (102, 1) and (103, 3). A lookup has customer IDs 1 and 2. An inner join should return orders 101 and 102, regardless… Continue reading on Medium »
 
-**Quick fact (Interview Q):** Q: What's the difference between groupByKey and reduceByKey? A: reduceByKey combines values on each partition before the shuffle (map-side combine), so far less data moves across the network.
+**Quick fact (Interview Q):** Q: Why can a job fail with 'Container killed by YARN for exceeding memory limits'? A: Off-heap usage (Python workers, overhead) exceeded spark.executor.memoryOverhead. Raise overhead or cut per-task data.
 
-<sub>updated 2027-01-01</sub>
+<sub>updated 2027-01-02</sub>
 <!-- FACT:END -->
 
 ## As a card
 
-<img src="./cards/2027-01-01-002ebc.svg" alt="Today's data engineering pick" width="100%"/>
+<img src="./cards/2027-01-02-d8d6e7.svg" alt="Today's data engineering pick" width="100%"/>
 
 Embed it anywhere (e.g. your profile README):
 

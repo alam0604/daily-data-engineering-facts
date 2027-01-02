@@ -304,5 +304,11 @@
   "url": "https://dev.to/renanpyd/como-aprendi-apache-spark-parte-18-performance-tuning-avancado-20gd",
   "title": "Como aprendi Apache Spark — Parte 18: Performance Tuning avançado",
   "source": "dev.to"
+ },
+ {
+  "date": "2027-01-02",
+  "url": "https://vishaltaneja100.medium.com/read-a-spark-join-plan-before-adding-a-broadcast-hint-d5fde7a646ce",
+  "title": "Read a Spark Join Plan Before Adding a Broadcast Hint",
+  "source": "Medium"
  }
 ]
